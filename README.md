@@ -4,6 +4,8 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 
 > 本仓库只托管**官网前端**。Android 应用本体在 [zyq0270/NASMusicTV](https://github.com/zyq0270/NASMusicTV)（Gitee 镜像：[hxzhang2000/NASMusicTV](https://gitee.com/hxzhang2000/NASMusicTV)）。最新版 APK 通过 **Gitee Release** 分发，不随站点产物发布。
 
+🌐 **官网主页**：[https://nasmusictv-10j3m3sd.maozi.io/](https://nasmusictv-10j3m3sd.maozi.io/)
+
 [![Release](https://img.shields.io/github/v/release/zyq0270/NASMusicTV?color=blue&label=App%20Release)](https://github.com/zyq0270/NASMusicTV/releases)
 [![Website](https://img.shields.io/badge/website-repo-00d4aa?logo=github)](https://github.com/zyq0270/NASMusicTV-Website)
 [![Gitee](https://img.shields.io/badge/Gitee-NASMusicTV--Website-red?logo=gitee)](https://gitee.com/hxzhang2000/NASMusicTV-Website)
@@ -180,6 +182,7 @@ docker run --rm -p 8080:80 nasmtv-web   # http://localhost:8080
 
 ## 相关链接
 
+- **官网主页**：[https://nasmusictv-10j3m3sd.maozi.io/](https://nasmusictv-10j3m3sd.maozi.io/)
 - **官网源码（本站）**：[GitHub](https://github.com/zyq0270/NASMusicTV-Website) · [Gitee](https://gitee.com/hxzhang2000/NASMusicTV-Website)
 - **应用源码**：[GitHub](https://github.com/zyq0270/NASMusicTV) · [Gitee](https://gitee.com/hxzhang2000/NASMusicTV)
 - **版本发布记录**：[GitHub Releases](https://github.com/zyq0270/NASMusicTV/releases) · [Gitee Releases](https://gitee.com/hxzhang2000/NASMusicTV/releases)
