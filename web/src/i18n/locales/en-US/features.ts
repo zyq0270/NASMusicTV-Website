@@ -134,6 +134,9 @@ export const enFeatures = {
         "Song details panel: bitrate, sample rate and encoding format shown on hover",
         "Recent plays: persisted, independent of any NAS connection",
         "Separation failure diagnostics: when high-quality separation fails during K-song, the full error text and device diagnostics are shown, and the last failure details can be reviewed in Settings → Playback",
+        "Loudness normalization: ReplayGain applies per track or per album, positive gain runs through global headroom to avoid clipping, and Ogg / Opus / Vorbis tags parse per codec",
+        "Gapless playback: an optional gapless mode with short fades between tracks; gapless probes retry automatically after connectivity returns while definitive results stay cached",
+        "Weak-network URL prefetch: the next track's direct link resolves ahead of time, and a failed resolve stops on an actionable page with retry / switch-source instead of silently skipping; lyric / cover / link caches have configurable caps",
       ],
     },
     cover: {
@@ -186,6 +189,8 @@ export const enFeatures = {
         "Favorites and recent plays: play-count stats, with recent plays including online songs",
         "Playlists: create, delete, play and manage songs",
         "Song row actions: favorite / add to queue / add to playlist / delete, arranged inline for touch",
+        "Metadata cleanup & duplicate merging: one display read model covers library / search / favorites / history / playlists / queue / remote, and merging never makes two tracks vanish at once",
+        "Portable playlists: export to JSON v3 and portable M3U with dedup on import, plus push to backend playlists resuming by playlist name and current connection",
       ],
     },
     "quick-dial": {
@@ -210,6 +215,8 @@ export const enFeatures = {
         "Recent plays: persisted play history, independent of any NAS connection, refreshed when entering My Page",
         "Local playlists: a teal “+ New playlist” entry; playlist rows show name and track count (e.g. “My Likes · 1 track”)",
         "Playlist row actions: play (teal) / rename / remove (yellow), all operable with the remote without entering a second-level page",
+        "Annual listening report: a dedicated yearly data page with full counts for complete years, labels for incomplete years and history backfill",
+        "Playlist export & push: JSON v3 / portable M3U export and dedup on import, plus direct push to backend playlists with resume after interruption",
       ],
     },
     settings: {
@@ -253,6 +260,8 @@ export const enFeatures = {
         "On-demand permissions: no more storage, notification or microphone permission prompts and no battery-optimization whitelist onboarding — install and use; local music is enabled on demand in Settings",
         "Android Auto / Wear OS: media browse tree for browsing the play queue in cars and on watches",
         "Phone remote page (opened by scanning): “Play queue / Search” dual tabs at the top with a centered “NASMusicTV Remote” title, a “Now playing” card showing the current track and source, queue rows supporting ↓ download / ↑↓ reorder / × remove, and a search tab that adds songs directly to the TV queue",
+        "4×2 home-screen widget: play / previous / next / favorite share one throttle, and the subtitle falls back to placeholder copy when artist and album are both empty",
+        "External playback control: an app-level media session shares playback mode and favorite state, so favorite toggles from the notification, system media card and widget sync instantly to My Favorites",
       ],
     },
   },
