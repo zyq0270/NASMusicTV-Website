@@ -1,7 +1,16 @@
 # NASMusicTV 应用 CHANGELOG 快照
 
-> 由 `../NASMusicTV/CHANGELOG.md` 截取 v2.39.x 全量段落生成，供 Docker / CI 构建回落使用（已同步至 v2.39.30）。
+> 由 `../NASMusicTV/CHANGELOG.md` 截取 v2.39.x 全量段落生成，供 Docker / CI 构建回落使用（已同步至 v2.39.31）。
 > 应用发版后请重新运行同步脚本刷新本文件。
+
+## \[v2.39.31] - 2026-11-28
+
+> 修复「打开统计页即崩溃」。根因：Kotlin 按声明顺序初始化字段与 init 块，而 `viewModelScope` 用 `Dispatchers.Main.immediate` ⇒ 主线程构造 `PlayStatsViewModel` 时，`init` 块里的 `launch` 同步执行，`snapshots.collect` 立刻收到 `loaded=true` 的快照并求值 `_monthlyBundle.value`；该字段的声明却排在 init 块之后，此刻仍是 null ⇒ 对 null 调用 getValue() 的 NPE。修法：把 `init` 块移到全部状态字段声明之后，并补两道回归 —— `ViewModelInitOrderGateTest`（源码级门禁，覆盖全部 ViewModel）与 `PlayStatsViewModelInitOrderTest`（运行时，含负向对照）。
+
+### Fixed
+
+- 打开统计页即崩溃（NullPointerException）：`PlayStatsViewModel` 的 `init` 块移到全部状态字段声明之后，构造期不再读到未初始化的状态流。
+- 本地曲库原始索引在 Android 5.x/6.x（API 22/23）上不再触发 `NoSuchMethodError`：`HashMap.putIfAbsent` 改用 Kotlin 标准库 `getOrPut`（同时消除 lint 的 NewApi 报错）。
 
 ## \[v2.39.30] - 2026-11-28
 

@@ -22,10 +22,10 @@ export const enPages = {
       "From the aggregated multi-source library to word-by-word karaoke lyrics, real-time vocal elimination, Bilibili MVs and weather radio, NAS Music TV fills in every music experience the TV was missing.",
     viewEffects: "Browse the effects gallery →",
     whatsNewEyebrow: "What's new",
-    whatsNewTitle: "What shipped in v2.39.30",
+    whatsNewTitle: "What shipped in v2.39.31",
     whatsNewVersion: "App {version} · 2026-11-28",
     whatsNewLead:
-      "All seven roadmap v2.3 features have landed: loudness normalization and gapless playback, portable playlists with resumable push, one shared voice / text search, metadata cleanup and duplicate merging, an annual listening report, weak-network prefetch and a 4×2 home-screen widget — followed by an incremental review that fixed 20 more details.",
+      "After the seven roadmap v2.3 features landed, two patches followed: v2.39.30 fixed 20 review details, and v2.39.31 hotfixes a crash when opening the stats page plus local-index compatibility on Android 5.x / 6.x.",
     whatsNewItems: [
       {
         title: "Loudness normalization & gapless",
@@ -48,8 +48,8 @@ export const enPages = {
         desc: "A new annual listening report page with full-year counts, incomplete-year labels and history backfill; plus a 4×2 home-screen widget and app-level external playback control that share playback mode and favorite state through the system media session.",
       },
       {
-        title: "Weak-network playback & 20 fixes",
-        desc: "Playback URL prefetch on weak networks, an actionable resolve-failure state and caps for lyric / cover / link caches; 20 review fixes cover favorite broadcasts, versioned cover-cache rotation, LAME delay and padding decoding, and M3U imports no longer dropping playable URLs.",
+        title: "Crash fix & weak-network details",
+        desc: "The crash when opening the stats page is fixed by reordering ViewModel initialization, backed by a source-level gate and a runtime regression test; the local-library index no longer hits NoSuchMethodError on Android 5.x / 6.x. Also included: playback URL prefetch on weak networks, an actionable resolve-failure state, and 20 review fixes (favorite broadcasts, versioned cover-cache rotation, M3U imports no longer dropping playable URLs).",
       },
     ],
     whatsNewMore: "Full release summary →",
