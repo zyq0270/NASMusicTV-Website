@@ -13,6 +13,28 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.2] - 2026-11-30
+
+内容同步（patch）：官网跟随 Android 应用 v2.39.31 → **v2.39.34**，补入 11-29 三连发修复。
+
+### Added
+- 下载页「版本说明」新增 v2.39.34 / v2.39.33 / v2.39.32 摘要，中英双语同步。
+- `appChangelog.md` 快照刷新至 v2.39.34，Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.34**（versionCode 219，2026-11-29），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.34`，`recentChangelog` 增三条（仅最新版标 NEW）。
+- 首页 What's new 标题 / 导语改为「四连发修复」口径，第六卡改为「四连发修复：崩溃到搜索」；界面预览设置页版本描述与 FAQ 体积说明同步 v2.39.34。
+- 功能页补入「任意页签搜歌」与快选器的电视适配说明（OK 键等同 Enter、按中央条目确认、拨盘不抢焦点）；中英词典同步。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 统一 1.5.1 → **1.5.2**。
+
+### 说明
+- 截至同步时，v2.39.29 ~ v2.39.34 均未发版；主下载入口仍为 Gitee `/releases/latest`，发布后自动对齐。
+- 站点静态文案保持「公开版可选 27 套特效 / 照片墙 70 种转场」口径，本次为纯修复版本，未改动数量。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.1] - 2026-11-29
 
 内容同步（patch）：官网跟随 Android 应用 v2.39.30 → **v2.39.31**，补入统计页崩溃修复与 Android 5.x / 6.x 兼容。

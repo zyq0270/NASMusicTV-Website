@@ -181,6 +181,7 @@ export const enFeatures = {
       summary: "Pinyin-initial search, album / artist grids, favorites and playlists",
       items: [
         "Search: substring / full-pinyin / initial matching (both “zjl” and “zhoujielun” find 周杰伦) + multi-word tokens + precise filtering; pinyin works across NAS / netdisk / local sources with server fallback on zero hits, and switching tabs re-searches in the new dimension; hitting an artist pages through their full discography",
+        "Songs from any tab: album, artist and song tabs all list songs whose title, artist, album or file name matches the query, with matching songs also shown under album and artist cards",
         "Search source switches: light up NAS / online / Baidu / Jamendo / local one by one, or “Light all” at once, with results merged by source priority",
         "Search result actions: hit count, one-tap “Play all” and “Add to queue”, with duration and download / favorite / add to queue / add to playlist icons at the end of each row",
         "Artists / albums / songs: grid card browsing, tap to enter the detail page",
@@ -203,6 +204,7 @@ export const enFeatures = {
         "Settings shows quick-pick stats per category with detail views and clearing; stats are included in backup export / restore (DataStore key quick_pick_stats, cap 300)",
         "Search results now display in place for genres / eras / discover / radio instead of force-navigating to the search page, keeping each tab's own filters and card layout",
         "Light-theme polish: the scrim and panel follow the theme — a 70% white scrim with a transparent panel in light mode keeps one seamless full-screen overlay with the page visible underneath; duplicate queue items play by their real index",
+        "TV adaptation: the remote OK key (DPAD_CENTER) is treated like Enter and confirms the centered entry; dial entries no longer take focus, so repeated D-pad presses never disagree with the applied result",
       ],
     },
     mine: {

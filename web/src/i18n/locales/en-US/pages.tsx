@@ -22,10 +22,10 @@ export const enPages = {
       "From the aggregated multi-source library to word-by-word karaoke lyrics, real-time vocal elimination, Bilibili MVs and weather radio, NAS Music TV fills in every music experience the TV was missing.",
     viewEffects: "Browse the effects gallery →",
     whatsNewEyebrow: "What's new",
-    whatsNewTitle: "What shipped in v2.39.31",
-    whatsNewVersion: "App {version} · 2026-11-28",
+    whatsNewTitle: "What shipped in v2.39.34",
+    whatsNewVersion: "App {version} · 2026-11-29",
     whatsNewLead:
-      "After the seven roadmap v2.3 features landed, two patches followed: v2.39.30 fixed 20 review details, and v2.39.31 hotfixes a crash when opening the stats page plus local-index compatibility on Android 5.x / 6.x.",
+      "Four patches followed the seven roadmap v2.3 features: the stats-page crash and old-Android compatibility, empty URIs from unresolved queued tracks, TV dial selection and voice-entry handling — and the latest v2.39.34 makes library search hit songs from any tab.",
     whatsNewItems: [
       {
         title: "Loudness normalization & gapless",
@@ -48,8 +48,8 @@ export const enPages = {
         desc: "A new annual listening report page with full-year counts, incomplete-year labels and history backfill; plus a 4×2 home-screen widget and app-level external playback control that share playback mode and favorite state through the system media session.",
       },
       {
-        title: "Crash fix & weak-network details",
-        desc: "The crash when opening the stats page is fixed by reordering ViewModel initialization, backed by a source-level gate and a runtime regression test; the local-library index no longer hits NoSuchMethodError on Android 5.x / 6.x. Also included: playback URL prefetch on weak networks, an actionable resolve-failure state, and 20 review fixes (favorite broadcasts, versioned cover-cache rotation, M3U imports no longer dropping playable URLs).",
+        title: "Four patches, from crash to search",
+        desc: "v2.39.31 fixed the stats-page init-order crash and Android 5.x / 6.x index compatibility; v2.39.32 fixed empty URIs from queuing unresolved online tracks and turned off R8 in release builds; v2.39.33 makes the quick dial confirm the centered entry and hides voice entry on devices without a recognizer; v2.39.34 makes library search list matching songs from album, artist and song tabs alike.",
       },
     ],
     whatsNewMore: "Full release summary →",
