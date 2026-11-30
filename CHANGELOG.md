@@ -13,6 +13,30 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.3] - 2026-11-30
+
+内容同步（minor）：官网跟随 Android 应用 v2.39.34 → **v2.39.35**，补入 E56「磁带」频谱效果。
+
+### Added
+- 特效图集新增 `CASSETTE_TAPE`（磁带）一张快照，图集总数 29 → 30、公开版可选 27 → **28 套**；该快照取自应用设计对照原型（V13 定稿）的实渲染，页面以「原型对照」角标与说明标注，端上实拍待替换。
+- 下载页「版本说明」新增 v2.39.35 摘要（磁带效果、遥控器 / 手机走带操作、四行队列标签与三轮对照原型 + 两轮上机修订），中英双语同步。
+- `appChangelog.md` 快照刷新至 v2.39.35，Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.35**（versionCode 220，2026-11-30），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.35`，`recentChangelog` 增一条（仅最新版标 NEW）。
+- `APK_SIZE` 43 MB → **56 MB**：v2.39.32 起 release 关闭 R8，安装包体积随之增长；FAQ 体积说明与版本号同步。
+- 首页 What's new 六卡整体改写为磁带效果口径（VU 真值驱动、遥控器走带、手机点击命中、队列标签与艺术家、三轮原型修订、上机细节）。
+- 全站特效口径 27 → 28 套：首页统计、功能页播放控制、首页 Highlights、界面预览、特效图集页、页脚与站点副标题、`index.html` meta / JSON-LD 同步；JSON-LD `version` 更正为 1.5.3。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 统一 1.5.2 → **1.5.3**。
+
+### 说明
+- 截至同步时 v2.39.35 已在本仓库打 tag，Gitee Release 是否发版以实际页面为准；主下载入口为 `/releases/latest`，发版后自动对齐。
+- 照片墙转场仍为 70 种，本次未改动。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.2] - 2026-11-30
 
 内容同步（patch）：官网跟随 Android 应用 v2.39.31 → **v2.39.34**，补入 11-29 三连发修复。

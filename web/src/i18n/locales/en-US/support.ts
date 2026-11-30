@@ -25,7 +25,7 @@ export const enSupport = {
     },
     {
       q: "Why is the main download link on Gitee?",
-      a: "The v2.39.34 package is about 43 MB, above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds.",
+      a: "The v2.39.35 package is about 56 MB, above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds.",
     },
     {
       q: "Can I listen without connecting a NAS backend?",
@@ -57,6 +57,7 @@ export const enSupport = {
     },
   ],
   changelog: {
+    v2_39_35: "Added the E56 “Cassette Tape” visualizer (BASIC tier, selectable in all three quality levels): wood side panels and a brushed metal chassis, twin VU meters, a clear cassette bay and five transport keys; the VU needles are driven by real bass / mid / treble values with mechanical inertia and peak hold, settle to zero on silence, and the reels turn the same way the tape travels. Up / down on the remote moves focus across the transport keys and OK triggers the action, while phone swipes and canvas taps do the same; the label shows four lines of the real queue with the current track in black and the artist right-aligned on the title row. Three prototype-matching rounds and two on-device revisions landed in the same version (VU red arc, nameplate spacing, previous / next outer keys, peak-tick angle, tap hit-testing, shell screws and chamfers, lid lighting, hub details and vector key icons).",
     v2_39_34: "Library search now lists songs whose title, artist, album or file name contains the query from any tab — albums, artists or songs — and album / artist tabs also show matching songs under their cards.",
     v2_39_33: "Fixed the TV quick dial selecting one entry but applying another: the remote's OK key (DPAD_CENTER) is treated like Enter, dial entries are no longer focus targets, and the centered entry is what confirms. TVs without a speech recognizer no longer show an unselectable “Voice song request” entry.",
     v2_39_32: "Release builds no longer enable R8: no obfuscation and no resource shrinking, so output behaves like debug. Fixed empty URIs and missing progress when an unresolved online track entered the queue — unresolved tracks now use a silent placeholder and request URL resolution before playback starts; the TV search page no longer keeps “Voice search unsupported on this device” pinned in the corner, showing it only when the voice entry is tapped; and the quick dial confirms the centered entry.",
@@ -87,6 +88,7 @@ export const enSupport = {
       ARCADE_GAMES: "Arcade Collection",
       BEAT_FIREWORK: "Beat Fireworks",
       BIRDS_FLOCK: "Flock of Birds",
+      CASSETTE_TAPE: "Cassette Tape",
       CIRCULAR_RING: "Spectrum Ring",
       CONCENTRIC_GEARS: "Gears",
       CONSTELLATION: "Constellation",

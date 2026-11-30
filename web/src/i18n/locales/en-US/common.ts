@@ -40,7 +40,7 @@ export const enCommon = {
   },
   footer: {
     brandDesc:
-      "Open-source Android music player for TV, phone and tablet, bringing together NAS, online music, Baidu Netdisk and Jamendo sources, with 27 visualizer effects and 70 photo-wall transitions.",
+      "Open-source Android music player for TV, phone and tablet, bringing together NAS, online music, Baidu Netdisk and Jamendo sources, with 28 visualizer effects and 70 photo-wall transitions.",
     product: "Product",
     resources: "Resources",
     musicSources: "Supported music sources",
@@ -57,7 +57,7 @@ export const enCommon = {
   site: {
     tagline: "The open-source multi-source music player built for TV",
     subtitle:
-      "Bring NAS (Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛), local music, online music, Baidu Netdisk and Jamendo together in one player — with word-by-word karaoke lyrics, K-song backing tracks, MTV music videos, weather radio, 27 visualizer effects and 70 photo-wall transitions made for the big screen. A single APK serves both TV (remote control) and phone (touchscreen).",
+      "Bring NAS (Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛), local music, online music, Baidu Netdisk and Jamendo together in one player — with word-by-word karaoke lyrics, K-song backing tracks, MTV music videos, weather radio, 28 visualizer effects and 70 photo-wall transitions made for the big screen. A single APK serves both TV (remote control) and phone (touchscreen).",
     devices: ["Android TV", "Phone", "Tablet"],
   },
   stats: {

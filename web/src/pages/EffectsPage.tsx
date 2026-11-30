@@ -138,6 +138,11 @@ export default function EffectsPage() {
                   {shot.restricted && (
                     <span className="effect-restricted-badge">{t("effectsPage.restrictedBadge")}</span>
                   )}
+                  {shot.prototype && (
+                    <span className="effect-restricted-badge" title={t("effectsPage.prototypeHint")}>
+                      {t("effectsPage.prototypeBadge")}
+                    </span>
+                  )}
                   {failed[shot.enum] ? (
                     <span className="shot-placeholder">
                       <span className="shot-title">{nameOf(shot.enum)}</span>
@@ -243,6 +248,9 @@ export default function EffectsPage() {
                   {nameOf(current.enum)}
                   {current.restricted && (
                     <span className="effect-restricted-inline"> · {t("effectsPage.restrictedBadge")}</span>
+                  )}
+                  {current.prototype && (
+                    <span className="effect-restricted-inline"> · {t("effectsPage.prototypeBadge")}</span>
                   )}
                 </span>
                 <span className="effect-lightbox-enum">{current.enum}</span>

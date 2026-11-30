@@ -44,7 +44,7 @@ export const zhCommon = {
   },
   footer: {
     brandDesc:
-      "开源的 Android 音乐播放器（TV / 手机 / 平板通用），聚合 NAS、网络音乐、百度网盘与 Jamendo 多音乐源，支持 27 套可视化特效与照片墙 70 种转场。",
+      "开源的 Android 音乐播放器（TV / 手机 / 平板通用），聚合 NAS、网络音乐、百度网盘与 Jamendo 多音乐源，支持 28 套可视化特效与照片墙 70 种转场。",
     product: "产品",
     resources: "资源",
     musicSources: "支持的音乐源",
@@ -60,7 +60,7 @@ export const zhCommon = {
   site: {
     tagline: "为电视而生的开源多源音乐播放器",
     subtitle:
-      "聚合 NAS（Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛）、本地音乐、网络音乐、百度网盘与 Jamendo 多音乐源，支持逐字卡拉OK歌词、K 歌伴奏、MTV 音乐视频、天气电台、27 套可视化特效与照片墙 70 种转场等电视专属体验。同一 APK 同时适配电视（遥控器）与手机（触屏）。",
+      "聚合 NAS（Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛）、本地音乐、网络音乐、百度网盘与 Jamendo 多音乐源，支持逐字卡拉OK歌词、K 歌伴奏、MTV 音乐视频、天气电台、28 套可视化特效与照片墙 70 种转场等电视专属体验。同一 APK 同时适配电视（遥控器）与手机（触屏）。",
     devices: ["Android TV", "手机", "平板"],
   },
   stats: {

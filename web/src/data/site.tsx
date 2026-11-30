@@ -41,19 +41,19 @@ export const site = {
 
 /**
  * 应用最新版本（下载页 / 首页 / 关于页共用，唯一来源）。
- * 当前对应应用仓库 v2.39.34 / versionCode 219（2026-11-29）。
+* 当前对应应用仓库 v2.39.35 / versionCode 220（2026-11-30）。
  */
-export const APK_VERSION = "v2.39.34";
+export const APK_VERSION = "v2.39.35";
 
 /**
  * APK 分发方式（网站 1.3.3 起）：
- * v2.39.34 安装包约 43 MB，超过腾讯云 EdgeOne Makers 单文件 25 MiB 上限，
+ * v2.39.35 安装包约 56 MB（关闭 R8 后体积增长），超过腾讯云 EdgeOne Makers 单文件 25 MiB 上限，
  * 因此不随站点产物发布。主入口为「Gitee 最新 Release 页面」（/releases/latest），
  * 浏览器访问会 302 到最新版本的 Release 页，用户在该页点 APK 附件下载；
  * 好处是发版后无需改官网链接即可指向最新版。
  * GitHub / Gitee Releases 收录历史版本。发新版只需改 APK_VERSION（版本号 / 文件名 / 文案随动）。
  */
-export const APK_SIZE = "43 MB";
+export const APK_SIZE = "56 MB";
 
 /** 文件名仅用于版本卡展示；由版本号自动推导 */
 export const APK_FILE_NAME = `NASMusicTV-release-${APK_VERSION.replace(/\./g, "-")}.apk`;
@@ -93,7 +93,8 @@ export interface RecentChangelogEntry {
 }
 
 export const recentChangelog: RecentChangelogEntry[] = [
-  { version: "v2.39.34", date: "11-29", highlight: true },
+  { version: "v2.39.35", date: "11-30", highlight: true },
+  { version: "v2.39.34", date: "11-29" },
   { version: "v2.39.33", date: "11-29" },
   { version: "v2.39.32", date: "11-29" },
   { version: "v2.39.31", date: "11-28", highlight: true },
@@ -120,7 +121,7 @@ export const recentChangelog: RecentChangelogEntry[] = [
 ];
 
 /** 下载页「版本说明」标题范围 */
-export const CHANGELOG_RANGE = "v2.38.15 → v2.39.34";
+export const CHANGELOG_RANGE = "v2.38.15 → v2.39.35";
 
 /** 首页统计项：value 为数字本体，label 文案在词典 stats.<key> 中维护 */
 export interface StatItem {
@@ -131,7 +132,7 @@ export interface StatItem {
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
   { key: "parallelSources", value: "4" },
-  { key: "visualEffects", value: "27" },
+  { key: "visualEffects", value: "28" },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
 ];
