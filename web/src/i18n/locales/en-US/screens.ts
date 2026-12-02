@@ -21,7 +21,7 @@ export const enScreens = {
     karaoke: {
       name: "K-Song",
       tag: "TV only",
-      desc: "Full-screen immersive K-song: title and artist centered on top, two lines of word-by-word lyrics advancing on a frosted-glass card in the middle (the current word turns yellow), large play / previous / next buttons and a gradient progress bar at the bottom, and one-tap switching for pitch shift, playback speed, original / backing track and quality lock on the right. Instant preview is supported: ←/→ changes the setting live in the dialog, only confirming saves it, and going back restores the previous setting. Pairs with the phone QR remote.",
+      desc: "Full-screen immersive K-song: title and artist centered on top, two lines of word-by-word lyrics advancing on a frosted-glass card in the middle (the current word turns yellow), large play / previous / next buttons and a gradient progress bar at the bottom, and one-tap switching for pitch shift, playback speed, original / backing track and quality lock on the right. Instant preview is supported: ←/→ changes the setting live in the dialog, only confirming saves it, and going back restores the previous setting. Settings can choose whether this page opens with backing track or original vocals; it pairs with the phone QR remote.",
       hint: "Left / right keys on the remote switch original / backing track",
     },
     mtv: {
@@ -80,7 +80,7 @@ desc: "28 selectable full-screen visualizer effects in the public build (the cla
     settings: {
       name: "Settings",
       tag: "TV / Phone",
-      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page.",
+      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song page default mode in the Lyrics & K-song section (backing track / original vocals), last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page.",
     },
     connection: {
       name: "Connection",
@@ -90,7 +90,7 @@ desc: "28 selectable full-screen visualizer effects in the public build (the cla
     about: {
       name: "About",
       tag: "TV / Phone",
-      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.35, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
+      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.38, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
     },
     remote: {
       name: "Phone Remote",

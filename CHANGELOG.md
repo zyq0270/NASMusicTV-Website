@@ -13,6 +13,28 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.4] - 2026-12-02
+
+内容同步（minor）：官网跟随 Android 应用 v2.39.35 → **v2.39.38**，补齐三连发（v2.39.36 增量审查修复 / v2.39.37 退出黑屏等待修复 / v2.39.38 K 歌页默认模式与老电视设置页崩溃修复）。
+
+### Added
+- 下载页「版本说明」新增 v2.39.38 / v2.39.37 / v2.39.36 三条摘要（中英双语）：K 歌页默认伴唱 / 原唱开关、设置页 VerifyError 拆分、退出确认路径瘦身、搜索命中口径与艺术家相关性、磁带小键盘 Enter 与搜索网格 key、电视端「我的页面」歌名完整显示。
+- 功能页「设置与个性化」补入「歌词与 K 歌 · K歌页面」默认模式项；界面预览的 K 歌页与设置页描述同步说明。
+- `appChangelog.md` 快照刷新至 v2.39.38（补齐三版 Added / Changed / Fixed 原文），Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.38**（versionCode 223，2026-12-02），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.38`，`recentChangelog` 增三条（v2.39.38 / v2.39.37 标 NEW）。
+- 首页 What's new 六卡整体改写为三连发口径；界面预览「关于」页与 FAQ 的版本号 → v2.39.38，FAQ 体积说明补充「v2.39.32 起关闭 R8」；`site.tsx` 安装包体积注释同步。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 统一 1.5.3 → **1.5.4**，`web/index.html` JSON-LD `version` 同步；README 当前同步状态、APK 分发表、What's new 描述与版本说明一并更新（顺带修正上一版遗留的 v2.39.34 / 43 MB 旧口径）。
+
+### 说明
+- 应用仓库已打 tag 至 v2.39.36，Gitee 最新 Release 当前也为 v2.39.36；v2.39.37 / v2.39.38 尚未发版。主下载入口为 `/releases/latest`，发版后自动对齐。
+- 特效口径不变（公开版 28 套，图集 30 张），照片墙转场仍为 70 种。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.3] - 2026-11-30
 
 内容同步（minor）：官网跟随 Android 应用 v2.39.34 → **v2.39.35**，补入 E56「磁带」频谱效果。

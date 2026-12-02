@@ -234,6 +234,7 @@ export const enFeatures = {
         "Local music: master switch for the local source, indexed track count and a “Rescan” entry, with on-demand permissions",
         "Visualizer quality: low / medium / high tiers to match visualizer detail and frame rate to device performance, keeping older devices smooth",
         "Playback settings: playback mode, equalizer, in-app volume, lyric scaling, cover filters, last high-quality separation failure details and more",
+        "Lyrics & K-song · K-song page: choose whether the K-song page opens with the backing track (on, default) or original vocals (off); either can still be switched inside the page",
         "Download & server: download directory and concurrency management, backend connections and endpoint configuration (including the fnOS access code)",
       ],
     },
