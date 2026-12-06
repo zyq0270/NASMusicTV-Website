@@ -25,7 +25,7 @@ export const enSupport = {
     },
     {
       q: "Why is the main download link on Gitee?",
-      a: "The current v2.39.38 package is about 56 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds.",
+      a: "The current v2.39.42 package is about 56 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds.",
     },
     {
       q: "Can I listen without connecting a NAS backend?",
@@ -57,6 +57,10 @@ export const enSupport = {
     },
   ],
   changelog: {
+    v2_39_42: "The now-playing page gains a “Re-resolve” entry: online songs can be re-resolved, and consecutive taps keep trying other versions. Playback settings add an “Auto-find full song” switch (off by default) that searches for a full version when a track actually plays for 60 seconds or less, with a “Looking for the full version…” banner; an “Extended resolve scope” switch (also off by default) lets the same source and other sources consider live versions and same-title songs with no artist credited, marking the result “Switched (extended scope)”. Several device-test rounds in the same version fixed repeated hits on the same preview URL, missing banners, premature stopping when a candidate was still a preview, and inconsistent manual / auto result styling.",
+    v2_39_41: "Added the E57 “Lighthouse” visualizer: volumetric clouds, sea and light beams ported line by line from the design prototype, selectable only at the highest quality tier. It scales the main canvas, sea mesh and sky recompute frequency by frame time at runtime, uses cheaper shader steps at the low tier, and fixes black squares on the night sea on some TVs.",
+    v2_39_40: "Artist avatars fixed end to end: library artist pages and artist details now read one shared live avatar table, with multi-level sources (local cache, music backend, online artist art); network-only artists show an avatar on their detail page and cached art is reused. Fixed cold starts showing only a fallback cover, some artists in the same grid missing avatars, first-load failures never retrying, and Jellyfin landscape art being passed off as a circular artist avatar.",
+    v2_39_39: "Fixed downloaded songs missing from local / online album details (multi-artist collaborations), playback errors after a downloaded file disappears, and unplayable FLAC on devices without native support. Version raised to v2.39.39 (versionCode 224).",
     v2_39_38: "Settings gains a “K-song page” switch in the Lyrics & K-song section: entering the K-song page defaults to backing track (on) or original vocals (off), and either can still be switched at any time inside the page. Fixed an immediate crash when opening Settings on old Android 5.1 TVs: the oversized Settings composable was split along section boundaries into a general section, five section composables and sidebar / routing composables, with 176 parameters folded into SettingsScreenParams; dex probes confirm every method passes the legacy verifier.",
     v2_39_37: "Fixed slow TV exit and the black-screen wait: after confirming exit, the main thread only does a light state update and the dialog (with a 70% black scrim) is dismissed immediately; player release, stopService and disconnect waiting moved off the confirmation path (IO coroutine, then back to the main thread), with the disconnect timeout tightened from 1.5s to 500ms. Verified on device.",
     v2_39_36: "Landed the incremental review fixes for v2.39.32–v2.39.35: library search results are headed “Matched songs (N)”, and artist search keeps only relevant cards; the cassette visualizer responds to NumPad Enter from Bluetooth keyboards; search grids on album / artist / genre / decade pages use indexed keys so same-ID results from different sources can no longer crash the page; only on the TV “My page”, favorites / playlist song rows move duration and action buttons to the line below the title so long titles are no longer truncated (library and other screens are unchanged).",
@@ -102,6 +106,7 @@ export const enSupport = {
       HYPNOTIC_FUNCTION: "Hypnotic",
       LIGHT_BEAMS: "Light Beams",
       LIQUID_GRID: "Liquid Grid",
+      LIGHTHOUSE: "Lighthouse",
       LIQUID_RIPPLE: "Liquid Ripple",
       LOFI_CITY: "Pixel City",
       LYRICS_STAGE: "Lyric Stage",

@@ -35,6 +35,7 @@ export const effects: EffectShot[] = [
   { enum: "ECO_GLOBE" },
   { enum: "HIGHWAY", restricted: true },
   { enum: "HYPNOTIC_FUNCTION" },
+  { enum: "LIGHTHOUSE" },
   { enum: "LIGHT_BEAMS" },
   { enum: "LIQUID_GRID" },
   { enum: "LIQUID_RIPPLE" },
@@ -61,5 +62,5 @@ export const effectSrc = (shot: EffectShot): string => `${EFFECTS_DIR}${shot.enu
 /** 图集中因版权原因未公开的效果（仅展示快照） */
 export const restrictedEffects = effects.filter((s) => s.restricted);
 
-/** 公开版可选特效数 = 图集总数 − 未公开数（当前 30 − 2 = 28，与应用公开版一致） */
+/** 公开版可选特效数 = 图集总数 − 未公开数（当前 31 − 2 = 29，与应用公开版一致） */
 export const publicEffectCount = effects.length - restrictedEffects.length;

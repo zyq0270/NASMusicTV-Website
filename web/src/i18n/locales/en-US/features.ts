@@ -128,7 +128,7 @@ export const enFeatures = {
         "Queue row info: index, title, artist, source / status tags (“Downloaded” in blue-teal / “Online” in green), 0:00 duration, and inline download ↓ / move up ↑ / remove × actions",
         "Equalizer: presets + per-band gain adjustment",
         "In-app volume: 0–100% app-level gain independent of system volume, with dual entries in the settings slider and the playback page volume bar, and automatic crossfade adaptation between tracks",
-        "Visualizer stage: 28 selectable effects in the public build (the classic 26 plus the Arcade Collection and the Cassette Tape), plus experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, instant left / right switching and the effect you pick stays fixed; the cassette effect also takes up / down on the remote to move focus across rewind / play / pause / stop / fast-forward and OK to trigger it; the full screen keeps only the exit button top-left, the lyric pill on top, the song title and artist bottom-left and the progress dots at the bottom; the lyric dot matrix auto-scales its font and particles pulse with the beat",
+        "Visualizer stage: 29 selectable effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse — high-quality tier only), plus experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, instant left / right switching and the effect you pick stays fixed; the cassette effect also takes up / down on the remote to move focus across rewind / play / pause / stop / fast-forward and OK to trigger it; the full screen keeps only the exit button top-left, the lyric pill on top, the song title and artist bottom-left and the progress dots at the bottom; the lyric dot matrix auto-scales its font and particles pulse with the beat",
         "Vocal elimination: separates vocals from the backing track in real time, keeping K-song backing music intact",
         "Pitch shift / playback speed: adjustable on the playback page to match the backing track and rhythm while singing",
         "Song details panel: bitrate, sample rate and encoding format shown on hover",
@@ -137,6 +137,7 @@ export const enFeatures = {
         "Loudness normalization: ReplayGain applies per track or per album, positive gain runs through global headroom to avoid clipping, and Ogg / Opus / Vorbis tags parse per codec",
         "Gapless playback: an optional gapless mode with short fades between tracks; gapless probes retry automatically after connectivity returns while definitive results stay cached",
         "Weak-network URL prefetch: the next track's direct link resolves ahead of time, and a failed resolve stops on an actionable page with retry / switch-source instead of silently skipping; lyric / cover / link caches have configurable caps",
+        "Preview re-resolve and full-song upgrade: the now-playing page has a “Re-resolve” entry that re-fetches the link and tries other versions on consecutive taps; Settings can auto-find a full version when a track plays for 60 seconds or less and extend resolve scope to live versions and same-title songs with no artist credited (results marked “Switched (extended scope)”)",
       ],
     },
     cover: {
@@ -144,7 +145,7 @@ export const enFeatures = {
       summary: "Multi-cover rotation, filter adjustment and lyric source tags",
       items: [
         "Album covers: embedded metadata extraction + online fetching",
-        "Artist covers: artist images fetched automatically",
+        "Artist avatars: library artist pages and details read one shared live avatar table, with local cache / music backend / online artist art sources and avatars on network-only artist pages; cold-start fallbacks, mixed missing avatars and first-load failures all fixed",
         "Multi-cover rotation: song / album / artist covers rotate every 10 seconds",
         "Lyric source tag: shows the current lyric source; tap to switch",
         "Cover filters: Gaussian blur intensity + dark mask opacity applied in real time",

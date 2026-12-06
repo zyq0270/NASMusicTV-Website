@@ -20,7 +20,7 @@ export const enHighlights = {
     },
     visualizer: {
       title: "Visualizer Library",
-      desc: "28 selectable full-screen effects: the classic 26 plus the new Arcade Collection and the Cassette Tape, alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage, Eco Earth and more — with low / medium / high quality tiers, switchable from the remote, and cassette transport keys you can drive with up / down.",
+      desc: "29 selectable full-screen effects: the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse (high-quality tier only), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage, Eco Earth and more — with low / medium / high quality tiers, switchable from the remote, and cassette transport keys you can drive with up / down.",
     },
     "photo-wall": {
       title: "Photo Wall Visualizer",

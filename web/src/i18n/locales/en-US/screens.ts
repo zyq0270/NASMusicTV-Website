@@ -15,7 +15,7 @@ export const enScreens = {
     player: {
       name: "Player",
       tag: "TV / Phone",
-      desc: "Album cover on the left and lyrics on the right, with cover filters (Gaussian blur + dark mask), a progress bar, control buttons, a visualizer spectrum and a song details panel; online songs show a NET badge.",
+      desc: "Album cover on the left and lyrics on the right, with cover filters (Gaussian blur + dark mask), a progress bar, control buttons, a visualizer spectrum and a song details panel; online songs show a NET badge and a “Re-resolve” entry, and previews of 60 seconds or less can be upgraded to the full version automatically.",
       hint: "Left / right keys change tracks; OK plays / pauses",
     },
     karaoke: {
@@ -33,8 +33,8 @@ export const enScreens = {
     visualizer: {
       name: "Visualizer Stage",
       tag: "TV / Phone",
-desc: "28 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection and the Cassette Tape), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font.",
-      hint: "Left / right keys instantly switch between the 28 effects",
+desc: "29 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse — high-quality tier only), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font.",
+      hint: "Left / right keys instantly switch between the 29 effects",
     },
     "photo-wall": {
       name: "Photo Wall",
@@ -80,7 +80,7 @@ desc: "28 selectable full-screen visualizer effects in the public build (the cla
     settings: {
       name: "Settings",
       tag: "TV / Phone",
-      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song page default mode in the Lyrics & K-song section (backing track / original vocals), last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page.",
+      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, the auto-find-full-song and extended-resolve-scope switches, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song page default mode in the Lyrics & K-song section (backing track / original vocals), last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page.",
     },
     connection: {
       name: "Connection",
@@ -90,7 +90,7 @@ desc: "28 selectable full-screen visualizer effects in the public build (the cla
     about: {
       name: "About",
       tag: "TV / Phone",
-      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.38, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
+      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.42, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
     },
     remote: {
       name: "Phone Remote",

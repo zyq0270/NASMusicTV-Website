@@ -41,9 +41,9 @@ export const site = {
 
 /**
  * 应用最新版本（下载页 / 首页 / 关于页共用，唯一来源）。
-* 当前对应应用仓库 v2.39.38 / versionCode 223（2026-12-02）。
+* 当前对应应用仓库 v2.39.42 / versionCode 227（2026-12-06）。
  */
-export const APK_VERSION = "v2.39.38";
+export const APK_VERSION = "v2.39.42";
 
 /**
  * APK 分发方式（网站 1.3.3 起）：
@@ -93,6 +93,10 @@ export interface RecentChangelogEntry {
 }
 
 export const recentChangelog: RecentChangelogEntry[] = [
+  { version: "v2.39.42", date: "12-06", highlight: true },
+  { version: "v2.39.41", date: "12-05", highlight: true },
+  { version: "v2.39.40", date: "12-04", highlight: true },
+  { version: "v2.39.39", date: "12-03" },
   { version: "v2.39.38", date: "12-02", highlight: true },
   { version: "v2.39.37", date: "12-01", highlight: true },
   { version: "v2.39.36", date: "12-01" },
@@ -124,7 +128,7 @@ export const recentChangelog: RecentChangelogEntry[] = [
 ];
 
 /** 下载页「版本说明」标题范围 */
-export const CHANGELOG_RANGE = "v2.38.15 → v2.39.38";
+export const CHANGELOG_RANGE = "v2.38.15 → v2.39.42";
 
 /** 首页统计项：value 为数字本体，label 文案在词典 stats.<key> 中维护 */
 export interface StatItem {
@@ -135,7 +139,7 @@ export interface StatItem {
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
   { key: "parallelSources", value: "4" },
-  { key: "visualEffects", value: "28" },
+  { key: "visualEffects", value: "29" },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
 ];
