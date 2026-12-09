@@ -33,7 +33,7 @@ export const enScreens = {
     visualizer: {
       name: "Visualizer Stage",
       tag: "TV / Phone",
-desc: "29 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse — high-quality tier only), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font.",
+desc: "29 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse — high-quality tier only), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font; the Lighthouse's waves / clouds / rain / camera motion and sun angle react to the music.",
       hint: "Left / right keys instantly switch between the 29 effects",
     },
     "photo-wall": {
@@ -44,7 +44,7 @@ desc: "29 selectable full-screen visualizer effects in the public build (the cla
     library: {
       name: "Library",
       tag: "TV / Phone",
-      desc: "Under the large “Library” title, all tabs — Search / Discover / Albums / Artists / Songs / Genres / Eras / Radio — are laid out in one row, with the tab bar horizontally scrollable and a persistent “Search songs, albums…” input on the right; the content area shows counts (e.g. “Artists (1960)”) and a vertical A–Z letter index on the right (the current letter highlighted), with a large rounded cover grid filling the screen.",
+      desc: "Under the large “Library” title, all tabs — Search / Discover / Albums / Artists / Songs / Genres / Eras / Radio — are laid out in one row, with the tab bar horizontally scrollable and a persistent “Search songs, albums…” input on the right; the content area shows counts (e.g. “Artists (1960)”) and a vertical A–Z letter index on the right (the current letter highlighted), with a large rounded cover grid filling the screen; once NAS connects, songs / albums load from a local cache first for an instant open.",
       hint: "Left / right to switch tabs, OK to select",
     },
     discover: {
@@ -80,7 +80,7 @@ desc: "29 selectable full-screen visualizer effects in the public build (the cla
     settings: {
       name: "Settings",
       tag: "TV / Phone",
-      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, the auto-find-full-song and extended-resolve-scope switches, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song page default mode in the Lyrics & K-song section (backing track / original vocals), last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page.",
+      desc: "Split left / right: a gear + “Settings” card on the left listing General / Playback / Download / Server with the active one highlighted in teal; the “General” panel on the right shows language (follow system / 中文 / English), theme (follow system / dark / light), focus highlight and interface animation switches, with the teal “✓ On” state directly visible; playback mode, in-app volume, the auto-find-full-song and extended-resolve-scope switches, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song page default mode in the Lyrics & K-song section (backing track / original vocals), last separation failure details, log level filter, weather API key and endpoint configuration are all managed on the same page; Cache management now groups NAS library cache (overview / rebuild / clear) and Baidu Netdisk index (status / cover-extraction progress / rebuild).",
     },
     connection: {
       name: "Connection",
@@ -90,7 +90,7 @@ desc: "29 selectable full-screen visualizer effects in the public build (the cla
     about: {
       name: "About",
       tag: "TV / Phone",
-      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.42, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
+      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.46, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
     },
     remote: {
       name: "Phone Remote",

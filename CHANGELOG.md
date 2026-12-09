@@ -13,6 +13,29 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.6] - 2026-12-09
+
+内容同步（minor）：官网跟随 Android 应用 v2.39.42 → **v2.39.46**，补齐四连发（v2.39.43 灯塔音乐驱动 / 沉浸页焦点与资源释放、v2.39.44 PCM 按需采集与 Jellyfin 载荷削减、v2.39.45 NAS 曲库本地缓存与缓存管理集中、v2.39.46 LX HTTP API 独立音源与 Meting 五端点健康统计）。
+
+### Added
+- 下载页「版本说明」新增 v2.39.43 ~ v2.39.46 四条中英摘要；首页 What's new 六卡整体改写为稳定性 / 速度四连发口径。
+- 功能页补入 LX HTTP API 与 Meting 五端点、NAS 曲库 Room 缓存、设置页缓存管理、按需 PCM 与灯塔音乐驱动；界面预览的可视化 / 曲库 / 设置 / 关于页描述同步；新增两条 FAQ（NAS 秒显原理、网络音乐源搭配）。
+- `appChangelog.md` 快照刷新至 v2.39.46（补齐四版 Added / Changed / Fixed 原文），Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.46**（versionCode 231，2026-12-09），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.46`，`recentChangelog` 增四条（v2.39.46 / v2.39.45 标 NEW）。
+- FAQ / 界面预览「关于」页版本号同步至 v2.39.46；`index.html` JSON-LD `downloadURL` 从过期的百度网盘分享改为 Gitee 最新 Release 页面。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 与 `index.html` JSON-LD 统一 1.5.5 → **1.5.6**。
+- README 同步状态表、APK 分发表、What's new 描述与快照口径更新，并注明发版状态。
+
+### 说明
+- 应用代码已到 v2.39.46，应用仓库 tag 与 Gitee 最新 Release 当前均为 v2.39.42；v2.39.46 APK 已在应用仓库本地构建但尚未发布。主下载入口为 `/releases/latest`，发版后自动对齐，官网链接无需改动。
+- 特效口径不变（公开版 29 套，图集 31 张），照片墙转场仍为 70 种。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.5] - 2026-12-06
 
 内容同步（minor）：官网跟随 Android 应用 v2.39.38 → **v2.39.42**，补齐四连发（v2.39.39 专辑 / 本地播放兜底、v2.39.40 艺术家头像、v2.39.41 灯塔效果、v2.39.42 试听版重解析与自动找完整版）。
