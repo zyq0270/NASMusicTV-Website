@@ -25,7 +25,7 @@ export const enSupport = {
     },
     {
       q: "Why is the main download link on Gitee?",
-      a: "The current v2.39.46 package is about 56 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds. The newest Gitee Release is currently v2.39.42 and will catch up automatically once v2.39.46 is published.",
+      a: "The current v2.39.48 package is about 56 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds. The newest Gitee Release is currently v2.39.46 and will catch up automatically once v2.39.48 is published.",
     },
     {
       q: "Why does the NAS library open almost instantly?",
@@ -65,6 +65,8 @@ export const enSupport = {
     },
   ],
   changelog: {
+    v2_39_48: "Added the E58 “Midnight Rain” visualizer: rain on fogged glass with out-of-focus city / forest lights, occasional lightning and automatic wiping; rain volume, flashes, bokeh brightness, wipe rhythm and droplet density respond to separate frequency bands, and the scene crossfades per track. The public build now offers 30 effects (32 in the list), selectable at all three quality tiers. Fixed black rims on droplets, the effect going black after a while, the scene not changing on track switch, fog residue and disappearing lights after a scene change, plus the Android 5.1 TV startup crash and Java 8 type hazards on older devices.",
+    v2_39_47: "Background CPU / battery governance: cover resolution moved to one shared single-thread worker with a 2–5 second random throttle per lookup and debounced merges; NAS cache rebuilds, full pulls and Baidu index paging are rate-limited too, taking measured process CPU from 409% to 54%. Also fixed disk cover-cache preload key mapping, dual-key artist avatar writes, empty-cache hits, cross-server cache mixing, half-written rebuilds and clear/rebuild overwrites. The former “LX HTTP API” is renamed “HTTP API” and is now a multi-backend pool with Jianbing Search, Xiaobai Music and TuneHub, per-backend throttling and 429 breakers, health badges and a selectable default; plus fixes for unplayable songs after disabling a source, quick-skip cancellations mis-marking Meting endpoints, and HTTP API health not accumulating.",
     v2_39_46: "Added the “LX HTTP API” independent online source switch (GD Music API). It can run alongside Meting: LX HTTP API is tried first and falls back to Meting on a miss, and it handles search and playback independently when used alone. Meting preset endpoints grew from three to five, with a collapsible list showing health status in Settings. Link resolution and lyric fetching now record endpoint successes and failures like search does, and the health table uses ConcurrentHashMap to eliminate cross-thread races. On upgrade, built-in LX script URLs refresh to a working list while sources you added or imported are left alone.",
     v2_39_45: "NAS library lists are now cached locally in Room (songs, albums and metadata): connecting to NAS shows cached data immediately and skips a full network pull, switching servers invalidates the cache, and reads are gated by the NAS source switch. The Music sources page keeps only “Re-cache” and a progress bar. Baidu Netdisk index cache management (index status / APIC cover-extraction progress / rebuild) joins full NAS cache management on the new Settings → Cache management page. Artist avatar resolution now tries Netease Cloud first and direct NAS lookup second.",
     v2_39_44: "The PCM spectrum channel is no longer always on while the visualizer is off — no capture and no FFT until you enter the visualizer. Jellyfin library / album-track / artist-track and similar list requests add enableUserData=false and image tag limits to trim payloads. The Lighthouse GL scene pads homogeneous coordinates in matMul (w=1 for 3-component vectors), so the render thread no longer crashes.",
@@ -129,6 +131,7 @@ export const enSupport = {
       PHOTO_WALL: "Photo Wall",
       QIANLI_SCROLL: "A Thousand Li of Rivers and Mountains",
       RADAR_GRID: "Radar",
+      RAIN_ON_GLASS: "Midnight Rain",
       SEASIDE: "Seaside",
       SNOW_CEDAR: "Snow Cedar",
       STAR_TRAILS: "Star Trails",

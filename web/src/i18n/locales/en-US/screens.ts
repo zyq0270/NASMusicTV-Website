@@ -33,8 +33,8 @@ export const enScreens = {
     visualizer: {
       name: "Visualizer Stage",
       tag: "TV / Phone",
-desc: "29 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape and the Lighthouse — high-quality tier only), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font; the Lighthouse's waves / clouds / rain / camera motion and sun angle react to the music.",
-      hint: "Left / right keys instantly switch between the 29 effects",
+desc: "30 selectable full-screen visualizer effects in the public build (the classic 26 plus the Arcade Collection, the Cassette Tape, the Lighthouse — high-quality tier only — and Midnight Rain), alongside experimental Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, one-tap exit in the top-left, the current lyric line in the top pill, the song title and artist always visible bottom-left, and progress dots at the bottom; the effect you pick on the remote stays fixed, the cassette effect takes up / down to pick a transport key and OK to trigger it, particles pulse with the beat and the lyric dot matrix auto-scales its font; the Lighthouse's waves / clouds / rain / camera motion and sun angle react to the music, and Midnight Rain maps rain volume / flashes / bokeh / wipe rhythm / droplet density to separate frequency bands.",
+      hint: "Left / right keys instantly switch between the 30 effects",
     },
     "photo-wall": {
       name: "Photo Wall",
@@ -90,7 +90,7 @@ desc: "29 selectable full-screen visualizer effects in the public build (the cla
     about: {
       name: "About",
       tag: "TV / Phone",
-      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.46, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
+      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.48, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
     },
     remote: {
       name: "Phone Remote",

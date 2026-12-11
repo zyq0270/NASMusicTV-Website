@@ -1,6 +1,6 @@
 # NASMusicTV-Website
 
-NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍这款开源的 Android 多源音乐播放器（电视 / 手机 / 平板通用）：聚合 NAS、网络音乐、百度网盘与 Jamendo 多音乐源，支持半圆快速选择器（Quick Dial）、逐字卡拉OK歌词、K 歌伴奏、MTV、天气电台、29 套公开可视化特效（图集展示 31 张，含 2 套版权未公开快照、1 张原型实渲染与 1 张灯塔端上实拍）与照片墙 70 种转场。
+NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍这款开源的 Android 多源音乐播放器（电视 / 手机 / 平板通用）：聚合 NAS、网络音乐、百度网盘与 Jamendo 多音乐源，支持半圆快速选择器（Quick Dial）、逐字卡拉OK歌词、K 歌伴奏、MTV、天气电台、30 套公开可视化特效（图集展示 32 张，含 2 套版权未公开快照、1 张原型实渲染与 2 张端上实拍：灯塔、午夜窗雨）与照片墙 70 种转场。
 
 > 本仓库只托管**官网前端**。Android 应用本体在 [zyq0270/NASMusicTV](https://github.com/zyq0270/NASMusicTV)（Gitee 镜像：[hxzhang2000/NASMusicTV](https://gitee.com/hxzhang2000/NASMusicTV)）。最新版 APK 通过 **Gitee Release** 分发，不随站点产物发布。
 
@@ -16,9 +16,9 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 
 | 对象 | 版本 | 日期 | 说明 |
 | --- | --- | --- | --- |
-| 官网 | v1.5.6 | 2026-12-09 | 同步 v2.39.43 ~ v2.39.46：灯塔动态、电视响应优化、NAS 曲库缓存与 LX HTTP API 音源 |
-| Android 应用 | v2.39.46（versionCode 231） | 2026-12-09 | 跨 v2.38.15 → v2.39.46 共 46 个版本；Gitee 最新 Release 当前为 v2.39.42（主下载入口会自动跟随新发版） |
-| 可视化特效 | 公开版可选 29 套 | — | 图集展示 31 张：29 套公开 + 2 套（像素城市 / 旷野公路）因版权未公开，仅展示快照；「磁带」为原型实渲染，「灯塔」为端上实拍（仅最高画质档） |
+| 官网 | v1.5.7 | 2026-12-11 | 同步 v2.39.47 ~ v2.39.48：后台 CPU 治理、HTTP API 多后端聚合与「午夜窗雨」新特效 |
+| Android 应用 | v2.39.48（versionCode 233） | 2026-12-11 | 跨 v2.38.15 → v2.39.48 共 48 个版本；Gitee 最新 Release 当前为 v2.39.46（主下载入口会自动跟随新发版） |
+| 可视化特效 | 公开版可选 30 套 | — | 图集展示 32 张：30 套公开 + 2 套（像素城市 / 旷野公路）因版权未公开，仅展示快照；「磁带」为原型实渲染，「灯塔」「午夜窗雨」为端上实拍（灯塔仅最高画质档） |
 | 照片墙转场 | 70 种 | — | 新增 33 种，下线 6 个故障效果 |
 
 ---
@@ -38,7 +38,7 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 ## 功能特性（站点本身）
 
 - **6 个路由页**：首页（Hero、统计、What's new、Highlights、功能模块、TV 界面 mockup、CTA）、功能特性、界面预览、特效图集、下载安装、关于项目。
-- **v2.39.46 What's new 区块**：首页六卡网格，覆盖 LX HTTP API 独立音源、Meting 五端点与健康统计、NAS 曲库本地缓存、设置页缓存管理、灯塔音乐驱动与电视响应优化。
+- **v2.39.48 What's new 区块**：首页六卡网格，覆盖「午夜窗雨」新特效、雨景频谱驱动、后台 CPU 409% → 54%、HTTP API 多后端聚合、缓存与网络源可靠性、老电视稳定性修复。
 - **中英双语 + 界面语言切换**：文案集中在 `web/src/i18n/locales/`（tsc 强制两种语言键齐全），顶栏「中 / EN」即时切换并 `localStorage` 持久化；`?lang=en` / `?lang=zh` 分享直达。
 - **深色沉浸设计系统**：青绿品牌色 `#00D4AA`、等宽大字统计、卡片悬浮焦点态。
 - **纯 CSS 界面 mockup + 内联 SVG 图标**：首屏零图片与零图标字体请求。
@@ -99,14 +99,14 @@ npm run smoke     # 双语 / 六路由 / 零运行时错误的冒烟护栏
 
 | 项 | 值 |
 | --- | --- |
-| 版本 | v2.39.46（应用代码；Gitee 最新 Release 当前为 v2.39.42） |
-| 文件名 | `NASMusicTV-release-v2-39-42.apk` |
+| 版本 | v2.39.48（应用代码；Gitee 最新 Release 当前为 v2.39.46） |
+| 文件名 | `NASMusicTV-release-v2-39-46.apk` |
 | 体积 | 约 56 MB |
 | 主入口 | Gitee **最新 Release 页面**（`/releases/latest`）：浏览器访问自动跳到最新版本的 Release 页，用户在该页点 APK 附件下载（免登录、无需提取码、国内快） |
 | 主链接 | `https://gitee.com/hxzhang2000/NASMusicTV/releases/latest`（常量 `APK_GITEE_LATEST`，发版后无需改官网即指向最新版） |
 | 历史版本 | GitHub Releases、Gitee Releases |
 
-> 同步说明：截至 2026-12-09，代码已到 v2.39.46（versionCode 231）；应用仓库 tag 最新为 v2.39.42，Gitee 最新 Release 当前也为 v2.39.42。v2.39.46 APK 已在应用仓库本地构建但尚未发布，主下载按钮指向 `/releases/latest`，发版后自动对齐，无需改官网链接。
+> 同步说明：截至 2026-12-11，代码已到 v2.39.48（versionCode 233）；应用仓库 tag 最新为 v2.39.48，Gitee 最新 Release 当前为 v2.39.46。v2.39.48 APK 已在应用仓库本地构建但尚未发布，主下载按钮指向 `/releases/latest`，发版后自动对齐，无需改官网链接。
 
 **为什么主入口用 Gitee 最新 Release 页面**：腾讯云 EdgeOne Makers 有**单文件 25 MiB**上限，当前约 56 MB 的安装包必然触发 `File size limit exceeded`，无法随站点发布。Gitee 的 `/releases/latest` 在浏览器访问时（带正常 Accept 头）会 302 到 `/releases/tag/<最新版>`，页面列出 APK 附件供点选；最大好处是**发版后官网链接无需改动即自动指向最新版**，避免忘记同步固定直链。
 
@@ -116,7 +116,7 @@ npm run smoke     # 双语 / 六路由 / 零运行时错误的冒烟护栏
 
 **自建 NAS / Docker 部署**若要恢复站内直链：把 APK 放进仓库根 `download/`，用 `INCLUDE_APK=1 npm run build` 构建（默认不拷贝，避免云端超限），并把 `site.tsx` 的 `APK_DOWNLOAD_URL` 改为指向 `APK_DIRECT_URL`（当前指向 `APK_GITEE_LATEST`）。
 
-下载页「更新内容」来自应用仓库 `CHANGELOG.md` 最新一节：本地构建优先读 `../NASMusicTV/CHANGELOG.md`，Docker / CI 回落 `web/src/data/appChangelog.md` 快照（已刷新到 v2.39.46）。
+下载页「更新内容」来自应用仓库 `CHANGELOG.md` 最新一节：本地构建优先读 `../NASMusicTV/CHANGELOG.md`，Docker / CI 回落 `web/src/data/appChangelog.md` 快照（已刷新到 v2.39.48）。
 
 ---
 
@@ -194,5 +194,5 @@ docker run --rm -p 8080:80 nasmtv-web   # http://localhost:8080
 
 ## 版本
 
-- 网站有**独立于 Android 应用**的版本号，唯一来源是 `web/package.json` 的 `version`（当前 `1.5.6`）。
+- 网站有**独立于 Android 应用**的版本号，唯一来源是 `web/package.json` 的 `version`（当前 `1.5.7`）。
 - 版本号与构建时间由 Vite 在构建时注入（`web/src/version.ts` → `SITE_VERSION` / `SITE_BUILD_TIME`），页脚与关于页自动同步。

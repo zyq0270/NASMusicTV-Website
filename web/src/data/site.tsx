@@ -41,10 +41,10 @@ export const site = {
 
 /**
  * 应用最新版本（下载页 / 首页 / 关于页共用，唯一来源）。
-* 当前对应应用仓库 v2.39.46 / versionCode 231（2026-12-09）。
- * 注：Gitee 最新 Release 当前为 v2.39.42，主下载入口 /releases/latest 会自动跟随发版。
+ * 当前对应应用仓库 v2.39.48 / versionCode 233（2026-12-11）。
+ * 注：Gitee 最新 Release 当前为 v2.39.46，主下载入口 /releases/latest 会自动跟随发版。
  */
-export const APK_VERSION = "v2.39.46";
+export const APK_VERSION = "v2.39.48";
 
 /**
  * APK 分发方式（网站 1.3.3 起）：
@@ -94,6 +94,8 @@ export interface RecentChangelogEntry {
 }
 
 export const recentChangelog: RecentChangelogEntry[] = [
+  { version: "v2.39.48", date: "12-11", highlight: true },
+  { version: "v2.39.47", date: "12-09", highlight: true },
   { version: "v2.39.46", date: "12-09", highlight: true },
   { version: "v2.39.45", date: "12-08", highlight: true },
   { version: "v2.39.44", date: "12-08" },
@@ -133,7 +135,7 @@ export const recentChangelog: RecentChangelogEntry[] = [
 ];
 
 /** 下载页「版本说明」标题范围 */
-export const CHANGELOG_RANGE = "v2.38.15 → v2.39.46";
+export const CHANGELOG_RANGE = "v2.38.15 → v2.39.48";
 
 /** 首页统计项：value 为数字本体，label 文案在词典 stats.<key> 中维护 */
 export interface StatItem {
@@ -144,7 +146,7 @@ export interface StatItem {
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
   { key: "parallelSources", value: "4" },
-  { key: "visualEffects", value: "29" },
+  { key: "visualEffects", value: "30" },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
 ];

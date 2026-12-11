@@ -13,6 +13,33 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.7] - 2026-12-11
+
+内容同步（minor）：官网跟随 Android 应用 v2.39.46 → **v2.39.48**，补齐两版（v2.39.47 后台 CPU / 耗电治理与 HTTP API 多后端聚合、v2.39.48 E58「午夜窗雨」与老电视启动修复）。
+
+### Added
+- 特效图集新增 `RAIN_ON_GLASS`（午夜窗雨）端上实拍快照（保留全屏播放的歌词与进度叠加层）：图集总数 31 → **32 张**、公开版可选 29 → **30 套**；页面说明标注「灯塔」「午夜窗雨」均为端上实拍，灯塔仍仅最高画质档可选。
+- 首页 What's new 六卡整体改写为 v2.39.48 口径：午夜窗雨、雨景频谱驱动、后台 CPU 409% → 54%、HTTP API 多后端聚合、缓存与网络源可靠性、老电视与播放稳定性。
+- 下载页「版本说明」新增 v2.39.47 / v2.39.48 两条中英摘要；功能页补入「午夜窗雨」频谱驱动与后台耗电治理；FAQ 版本号与 Gitee 最新 Release 口径更新。
+- `appChangelog.md` 快照刷新至 v2.39.48（补齐两版 Added / Changed / Fixed 原文），Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.48**（versionCode 233，2026-12-11），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.48`，`recentChangelog` 增两条（v2.39.48 / v2.39.47 标 NEW）。
+- 全站特效口径 29 → **30 套**、图集 31 → **32 张**：首页统计、功能页、Highlights、界面预览、特效图集页、`index.html` meta / JSON-LD、README 同步；相关描述补入「午夜窗雨」。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 与 `index.html` JSON-LD 统一 1.5.6 → **1.5.7**。
+- README 同步状态表、APK 分发表、What's new 描述与快照口径更新，并注明发版状态。
+
+### Removed
+- 清理 `docs/snapshot/`：32 张特效快照与 `web/public/effects/` 同名文件完全重复（约 28.5 MB），站点构建与页面均不依赖该目录；`docs/EDGEONE-DEPLOY.md` 已补充清理说明。
+
+### 说明
+- 应用代码已到 v2.39.48，应用仓库 tag 最新为 v2.39.48，Gitee 最新 Release 当前为 v2.39.46；v2.39.48 APK 已在应用仓库本地构建但尚未发布。主下载入口为 `/releases/latest`，发版后自动对齐，官网链接无需改动。
+- 照片墙转场仍为 70 种。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.6] - 2026-12-09
 
 内容同步（minor）：官网跟随 Android 应用 v2.39.42 → **v2.39.46**，补齐四连发（v2.39.43 灯塔音乐驱动 / 沉浸页焦点与资源释放、v2.39.44 PCM 按需采集与 Jellyfin 载荷削减、v2.39.45 NAS 曲库本地缓存与缓存管理集中、v2.39.46 LX HTTP API 独立音源与 Meting 五端点健康统计）。

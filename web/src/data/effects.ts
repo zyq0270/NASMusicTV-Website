@@ -48,6 +48,7 @@ export const effects: EffectShot[] = [
   { enum: "PHOTO_WALL" },
   { enum: "QIANLI_SCROLL" },
   { enum: "RADAR_GRID" },
+  { enum: "RAIN_ON_GLASS" },
   { enum: "SEASIDE" },
   { enum: "SNOW_CEDAR" },
   { enum: "STAR_TRAILS" },
@@ -62,5 +63,5 @@ export const effectSrc = (shot: EffectShot): string => `${EFFECTS_DIR}${shot.enu
 /** 图集中因版权原因未公开的效果（仅展示快照） */
 export const restrictedEffects = effects.filter((s) => s.restricted);
 
-/** 公开版可选特效数 = 图集总数 − 未公开数（当前 31 − 2 = 29，与应用公开版一致） */
+/** 公开版可选特效数 = 图集总数 − 未公开数（当前 32 − 2 = 30，与应用公开版一致） */
 export const publicEffectCount = effects.length - restrictedEffects.length;
