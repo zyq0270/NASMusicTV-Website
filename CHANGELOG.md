@@ -13,6 +13,29 @@
 ### 待办 / 已知问题
 - `web/index.html` 的 `og:image` 仍是相对路径，社交爬虫取不到分享封面；Pages 子路径下也需绝对 URL 才生效（正式入口建议自建域名后填绝对地址）。
 
+## [1.5.8] - 2026-12-13
+
+内容同步（minor）：官网跟随 Android 应用 v2.39.48 → **v2.39.51**，补齐三版（v2.39.49 网络音源 / 播放稳定性、v2.39.50 黑胶唱片封面、v2.39.51 写真样式）。
+
+### Added
+- 首页 What's new 六卡改写为 v2.39.51 口径：写真样式、黑胶唱片封面、沉浸页视觉统一、网络音源与缓存稳定性、播放与队列状态修复、交互与反馈补全。
+- 功能页「播放控制」补入沉浸播放页封面三态；界面预览「播放页」补充黑胶 / 写真样式与整页模糊封面背景说明；「关于」页版本号同步至 v2.39.51。
+- 下载页「版本说明」新增 v2.39.49 ~ v2.39.51 三条中英摘要；FAQ 版本号与 Gitee 最新 Release 口径更新。
+- `appChangelog.md` 快照刷新至 v2.39.51（补齐三版 Added / Changed / Fixed 原文），Docker / CI 构建可解析最新应用更新内容。
+
+### Changed
+- `APK_VERSION` → **v2.39.51**（versionCode 236，2026-12-13），`CHANGELOG_RANGE` → `v2.38.15 → v2.39.51`，`recentChangelog` 增三条（v2.39.51 / v2.39.50 标 NEW）。
+- 网站版本号 `package.json` / `web/package.json` / 两处 `package-lock.json` 与 `index.html` JSON-LD 统一 1.5.7 → **1.5.8**。
+- README 同步状态表、APK 分发表、What's new 描述与快照口径更新，并注明发版状态。
+
+### 说明
+- 应用代码已到 v2.39.51，应用仓库 tag 最新为 v2.39.48，Gitee 最新 Release 当前为 v2.39.48；v2.39.51 APK 已在应用仓库本地构建但尚未发布。主下载入口为 `/releases/latest`，发版后自动对齐，官网链接无需改动。
+- 特效口径不变（公开版 30 套，图集 32 张），照片墙转场仍为 70 种。
+
+### 验证
+- `npm run build`（tsc + vite + dist 同步）通过，构建期 CHANGELOG 最新版与 `APK_VERSION` 对账一致（无 `[app-changelog]` 告警）。
+- `npm run smoke`（双语 / 六路由 / `?lang=` 直达 / 零运行时错误）PASS。
+
 ## [1.5.7] - 2026-12-11
 
 内容同步（minor）：官网跟随 Android 应用 v2.39.46 → **v2.39.48**，补齐两版（v2.39.47 后台 CPU / 耗电治理与 HTTP API 多后端聚合、v2.39.48 E58「午夜窗雨」与老电视启动修复）。

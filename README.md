@@ -16,8 +16,8 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 
 | 对象 | 版本 | 日期 | 说明 |
 | --- | --- | --- | --- |
-| 官网 | v1.5.7 | 2026-12-11 | 同步 v2.39.47 ~ v2.39.48：后台 CPU 治理、HTTP API 多后端聚合与「午夜窗雨」新特效 |
-| Android 应用 | v2.39.48（versionCode 233） | 2026-12-11 | 跨 v2.38.15 → v2.39.48 共 48 个版本；Gitee 最新 Release 当前为 v2.39.46（主下载入口会自动跟随新发版） |
+| 官网 | v1.5.8 | 2026-12-13 | 同步 v2.39.49 ~ v2.39.51：沉浸播放页黑胶与写真样式、视觉统一，以及网络音源 / 播放稳定性修复 |
+| Android 应用 | v2.39.51（versionCode 236） | 2026-12-13 | 跨 v2.38.15 → v2.39.51 共 51 个版本；Gitee 最新 Release 当前为 v2.39.48（主下载入口会自动跟随新发版） |
 | 可视化特效 | 公开版可选 30 套 | — | 图集展示 32 张：30 套公开 + 2 套（像素城市 / 旷野公路）因版权未公开，仅展示快照；「磁带」为原型实渲染，「灯塔」「午夜窗雨」为端上实拍（灯塔仅最高画质档） |
 | 照片墙转场 | 70 种 | — | 新增 33 种，下线 6 个故障效果 |
 
@@ -38,7 +38,7 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 ## 功能特性（站点本身）
 
 - **6 个路由页**：首页（Hero、统计、What's new、Highlights、功能模块、TV 界面 mockup、CTA）、功能特性、界面预览、特效图集、下载安装、关于项目。
-- **v2.39.48 What's new 区块**：首页六卡网格，覆盖「午夜窗雨」新特效、雨景频谱驱动、后台 CPU 409% → 54%、HTTP API 多后端聚合、缓存与网络源可靠性、老电视稳定性修复。
+- **v2.39.51 What's new 区块**：首页六卡网格，覆盖写真样式、黑胶唱片封面、沉浸页视觉统一、网络音源与缓存稳定性、播放与队列状态修复、交互与反馈补全。
 - **中英双语 + 界面语言切换**：文案集中在 `web/src/i18n/locales/`（tsc 强制两种语言键齐全），顶栏「中 / EN」即时切换并 `localStorage` 持久化；`?lang=en` / `?lang=zh` 分享直达。
 - **深色沉浸设计系统**：青绿品牌色 `#00D4AA`、等宽大字统计、卡片悬浮焦点态。
 - **纯 CSS 界面 mockup + 内联 SVG 图标**：首屏零图片与零图标字体请求。
@@ -99,14 +99,14 @@ npm run smoke     # 双语 / 六路由 / 零运行时错误的冒烟护栏
 
 | 项 | 值 |
 | --- | --- |
-| 版本 | v2.39.48（应用代码；Gitee 最新 Release 当前为 v2.39.46） |
-| 文件名 | `NASMusicTV-release-v2-39-46.apk` |
+| 版本 | v2.39.51（应用代码；Gitee 最新 Release 当前为 v2.39.48） |
+| 文件名 | `NASMusicTV-release-v2-39-48.apk` |
 | 体积 | 约 56 MB |
 | 主入口 | Gitee **最新 Release 页面**（`/releases/latest`）：浏览器访问自动跳到最新版本的 Release 页，用户在该页点 APK 附件下载（免登录、无需提取码、国内快） |
 | 主链接 | `https://gitee.com/hxzhang2000/NASMusicTV/releases/latest`（常量 `APK_GITEE_LATEST`，发版后无需改官网即指向最新版） |
 | 历史版本 | GitHub Releases、Gitee Releases |
 
-> 同步说明：截至 2026-12-11，代码已到 v2.39.48（versionCode 233）；应用仓库 tag 最新为 v2.39.48，Gitee 最新 Release 当前为 v2.39.46。v2.39.48 APK 已在应用仓库本地构建但尚未发布，主下载按钮指向 `/releases/latest`，发版后自动对齐，无需改官网链接。
+> 同步说明：截至 2026-12-13，代码已到 v2.39.51（versionCode 236）；应用仓库 tag 最新为 v2.39.48，Gitee 最新 Release 当前为 v2.39.48。v2.39.51 APK 已在应用仓库本地构建但尚未发布，主下载按钮指向 `/releases/latest`，发版后自动对齐，无需改官网链接。
 
 **为什么主入口用 Gitee 最新 Release 页面**：腾讯云 EdgeOne Makers 有**单文件 25 MiB**上限，当前约 56 MB 的安装包必然触发 `File size limit exceeded`，无法随站点发布。Gitee 的 `/releases/latest` 在浏览器访问时（带正常 Accept 头）会 302 到 `/releases/tag/<最新版>`，页面列出 APK 附件供点选；最大好处是**发版后官网链接无需改动即自动指向最新版**，避免忘记同步固定直链。
 
@@ -116,7 +116,7 @@ npm run smoke     # 双语 / 六路由 / 零运行时错误的冒烟护栏
 
 **自建 NAS / Docker 部署**若要恢复站内直链：把 APK 放进仓库根 `download/`，用 `INCLUDE_APK=1 npm run build` 构建（默认不拷贝，避免云端超限），并把 `site.tsx` 的 `APK_DOWNLOAD_URL` 改为指向 `APK_DIRECT_URL`（当前指向 `APK_GITEE_LATEST`）。
 
-下载页「更新内容」来自应用仓库 `CHANGELOG.md` 最新一节：本地构建优先读 `../NASMusicTV/CHANGELOG.md`，Docker / CI 回落 `web/src/data/appChangelog.md` 快照（已刷新到 v2.39.48）。
+下载页「更新内容」来自应用仓库 `CHANGELOG.md` 最新一节：本地构建优先读 `../NASMusicTV/CHANGELOG.md`，Docker / CI 回落 `web/src/data/appChangelog.md` 快照（已刷新到 v2.39.51）。
 
 ---
 
@@ -194,5 +194,5 @@ docker run --rm -p 8080:80 nasmtv-web   # http://localhost:8080
 
 ## 版本
 
-- 网站有**独立于 Android 应用**的版本号，唯一来源是 `web/package.json` 的 `version`（当前 `1.5.7`）。
+- 网站有**独立于 Android 应用**的版本号，唯一来源是 `web/package.json` 的 `version`（当前 `1.5.8`）。
 - 版本号与构建时间由 Vite 在构建时注入（`web/src/version.ts` → `SITE_VERSION` / `SITE_BUILD_TIME`），页脚与关于页自动同步。

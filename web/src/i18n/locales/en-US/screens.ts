@@ -15,7 +15,7 @@ export const enScreens = {
     player: {
       name: "Player",
       tag: "TV / Phone",
-      desc: "Album cover on the left and lyrics on the right, with cover filters (Gaussian blur + dark mask), a progress bar, control buttons, a visualizer spectrum and a song details panel; online songs show a NET badge and a “Re-resolve” entry, and previews of 60 seconds or less can be upgraded to the full version automatically.",
+      desc: "Album cover on the left and lyrics on the right, with cover filters (Gaussian blur + dark mask), a progress bar, control buttons, a visualizer spectrum and a song details panel; online songs show a NET badge and a “Re-resolve” entry, and previews of 60 seconds or less can be upgraded to the full version automatically. In the immersive player the left side switches between cover / cover + vinyl / portrait (remote up / down or a vertical swipe), the whole page is a blurred artwork-tinted backdrop, and portrait mode tints the lyric backdrop from the artist photo with a seamless join.",
       hint: "Left / right keys change tracks; OK plays / pauses",
     },
     karaoke: {
@@ -90,7 +90,7 @@ desc: "30 selectable full-screen visualizer effects in the public build (the cla
     about: {
       name: "About",
       tag: "TV / Phone",
-      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.48, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
+      desc: "Settings navigation on the left (Cache management / Network check / Netdisk / Data management / About) and the teal “About” title on the right, with an info table of label-value rows: app name NAS Music TV, version v2.39.51, build type release, license GPL v3, supported backends Jellyfin / Navidrome / Subsonic / 道理鱼 / 飞牛, and real backend API versions and connection status viewable at runtime.",
     },
     remote: {
       name: "Phone Remote",
