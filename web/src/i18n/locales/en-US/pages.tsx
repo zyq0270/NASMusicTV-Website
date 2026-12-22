@@ -90,7 +90,7 @@ export const enPages = {
   screensPage: {
     title: "Screens",
     titleSub: " · designed for the living-room screen and phone landscape",
-    desc: "TV keeps the top navigation and remote focus system; phone automatically switches to bottom navigation and the MiniPlayer, with lock-screen controls and car / watch browsing. Below are the real screens.",
+    desc: "The UI has been flat since v2.40.0: controls have no background fill or border, focus shows a 3dp primary outline, and selected items use primary-colored text with a 2dp underline. TV keeps the top navigation and remote focus system; phone switches to bottom navigation and the MiniPlayer (the player itself uses a five-key transport bar), with lock-screen controls and car / watch browsing. Below are the real screens (MTV, visualizer, settings and phone remote still show the pre-redesign UI and will be replaced).",
     tvCardTitle: "TV-only experience",
     tvCardItems: [
       "Complete D-Pad focus navigation + HDMI-CEC remote media keys",

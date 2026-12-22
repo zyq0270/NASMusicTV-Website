@@ -39,8 +39,8 @@ export const enHighlights = {
       desc: "Auto-matches mood radio to the real-time weather, with dual weather sources and a 5-day forecast.",
     },
     "light-theme": {
-      title: "Light theme & focus highlight",
-      desc: "Theme follows the system or is pinned to dark / light; remote focus highlight is on by default, hides on touch and returns with the D-pad.",
+      title: "Light theme & flat focus",
+      desc: "Theme follows the system or is pinned to dark / light. Since v2.40.0 the UI is flat: controls have no background fill or border, focus shows a fixed 3dp primary outline and selected items use primary-colored text with a 2dp underline; the old Focus highlight switch is gone.",
     },
     "source-switch": {
       title: "Per-source master switches",
