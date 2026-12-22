@@ -66,7 +66,7 @@ export const zhCommon = {
   stats: {
     nasBackends: "NAS 后端支持",
     parallelSources: "音乐源并行搜索",
-    visualEffects: "可视化特效",
+    visualEffects: "可视化特效（含 2 套未公开）",
     photoTransitions: "照片墙转场",
     oneApk: "APK 双端通用",
   },

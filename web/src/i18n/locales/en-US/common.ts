@@ -63,7 +63,7 @@ export const enCommon = {
   stats: {
     nasBackends: "NAS backends",
     parallelSources: "Music sources searched in parallel",
-    visualEffects: "Visualizer effects",
+    visualEffects: "Visualizer effects (incl. 2 unreleased)",
     photoTransitions: "Photo-wall transitions",
     oneApk: "One APK for TV & phone",
   },

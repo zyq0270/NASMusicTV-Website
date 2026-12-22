@@ -1,4 +1,5 @@
 import React from "react";
+import { effects } from "./effects";
 import {
   HomeOutlined,
   CloudServerOutlined,
@@ -157,7 +158,7 @@ export interface StatItem {
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
   { key: "parallelSources", value: "5" },
-  { key: "visualEffects", value: "32" },
+  { key: "visualEffects", value: String(effects.length) },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
 ];
