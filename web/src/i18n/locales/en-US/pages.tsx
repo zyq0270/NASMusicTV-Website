@@ -58,11 +58,11 @@ export const enPages = {
     featuresTitlePre: "The complete toolkit for library, lyrics, playback and ",
     featuresTitleAccent: "dual-device interaction",
     featuresLead:
-      "{count} feature modules in all, from NAS, local scanning, netdisk and online music to word-by-word lyrics, K-song backing tracks and 32 visualizer effects — ready to use out of the box.",
+      "{count} feature modules in all, from NAS, local scanning, netdisk and online music to word-by-word lyrics, K-song backing tracks and 34 visualizer effects — ready to use out of the box.",
     viewAllFeatures: "View all {count} feature modules",
     screensTitle: "Interfaces designed for the remote and the big screen",
     screensLead:
-      "Top navigation with full remote control, multi-cover rotation every 10 seconds, artwork-tinted backgrounds, adjustable blur and filters, and a stage with 32 selectable effects — all polished for TV usage.",
+      "Top navigation with full remote control, multi-cover rotation every 10 seconds, artwork-tinted backgrounds, adjustable blur and filters, and a stage with 34 selectable effects — all polished for TV usage.",
     screensNote: "The above are real TV screens; see all {count} screens in the",
     screensNoteEnd: ".",
     browseAllScreens: "Browse all {count} screens",
@@ -78,7 +78,7 @@ export const enPages = {
     licensePill: "Open source · GPL v3",
     title: "All features",
     titleCount: " · {count} modules",
-    desc: "Five NAS backends, local and netdisk music, online catalogs and independent music, word-by-word lyrics and K-song backing tracks, 32 visualizer effects and the photo wall, plus TV remote and phone touch experiences — made for both the living room and life on the go.",
+    desc: "Five NAS backends, local and netdisk music, online catalogs and independent music, word-by-word lyrics and K-song backing tracks, 34 visualizer effects and the photo wall, plus TV remote and phone touch experiences — made for both the living room and life on the go.",
     ctaTitle: "Seen it all? Install it and give it a try",
     ctaDesc:
       "TV / phone / tablet share the same package — connect a NAS or listen to online music right after install.",
@@ -95,7 +95,7 @@ export const enPages = {
     tvCardTitle: "TV-only experience",
     tvCardItems: [
       "Direction and OK keys handle all browsing, search, song requests and queue operations, with TV remote media keys supported",
-      "32 selectable visualizer effects and 70 photo-wall transitions in low / medium / high quality; cassette transport keys respond to up / down, Midnight Rain paints a fogged window with out-of-focus lights, and Forest Cabin and Qingcheng Mountain bring two distinct music scenes",
+      "34 selectable visualizer effects and 70 photo-wall transitions in low / medium / high quality; cassette transport keys respond to up / down, Midnight Rain paints a fogged window with out-of-focus lights, and Forest Cabin and Qingcheng Mountain bring two distinct music scenes",
       "QR code on the K-song / MTV full-screen pages for phone queue control",
       "Notification bar with previous / play-pause / next",
     ],
@@ -116,8 +116,8 @@ export const enPages = {
     pillCount: "{count} snapshots",
     title: "Effects gallery",
     titleSub: " · {count} snapshots",
-    desc: "The visualizer stage fills the screen during playback, with 32 selectable effects in the public build and low / medium / high quality tiers to match your device; switch instantly with the remote's left / right keys. This page collects visual snapshots — tap any frame to enlarge.",
-    note: "These are visual snapshots; the real look varies slightly with quality tier and device performance. The gallery holds {count} snapshots, of which {publicCount} effects ship in the public build. Pixel City and Open Road are not included in the public build for licensing reasons — their snapshots are shown here for reference only. Cassette Tape, Forest Cabin and Qingcheng Mountain show final design visuals awaiting on-device captures. Lighthouse and Midnight Rain are on-device captures with playback overlays (lyrics and progress) retained; Lighthouse and Qingcheng Mountain are high-quality-tier only.",
+    desc: "The visualizer stage fills the screen during playback, with 34 selectable effects and low / medium / high quality tiers to match your device; switch instantly with the remote's left / right keys. This page collects visual snapshots — tap any frame to enlarge.",
+    note: "These are visual snapshots; the real look varies slightly with quality tier and device performance. The gallery holds {count} snapshots; Pixel City and Open Road are not included in the public build for licensing reasons — their snapshots are shown here for reference only. Cassette Tape, Forest Cabin and Qingcheng Mountain show final design visuals awaiting on-device captures. Lighthouse and Midnight Rain are on-device captures with playback overlays (lyrics and progress) retained; Lighthouse and Qingcheng Mountain are high-quality-tier only.",
     restrictedBadge: "Not publicly released",
     restrictedHint: "Not included in the public build for licensing reasons — snapshot shown for reference only.",
     prototypeBadge: "Prototype render",
@@ -217,7 +217,7 @@ export const enPages = {
     noAds: "No ads · No sign-up",
     positionTitle: "What it is",
     positionDesc:
-      "{name} is an Android music player for home audio-video setups. It unifies your self-hosted NAS library, on-device local music, online music and Baidu Netdisk music in one interface, and adds TV-specific experiences: word-by-word karaoke lyrics, K-song backing tracks, MTV music videos, weather radio, 32 visualizer effects and the photo wall.",
+      "{name} is an Android music player for home audio-video setups. It unifies your self-hosted NAS library, on-device local music, online music and Baidu Netdisk music in one interface, and adds TV-specific experiences: word-by-word karaoke lyrics, K-song backing tracks, MTV music videos, weather radio, 34 visualizer effects and the photo wall.",
     releaseTitle: "Installation",
     releaseDesc:
       "Released as a single universal package (currently v{version}), shared by phone, tablet, TV and emulator, with the right controls presented automatically for each device. The newest build is available on the newest Gitee Release page; historical versions are on GitHub / Gitee Releases.",

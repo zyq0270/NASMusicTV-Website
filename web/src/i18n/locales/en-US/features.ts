@@ -125,7 +125,7 @@ export const enFeatures = {
     },
     playback: {
       title: "Playback Controls",
-      summary: "Equalizer, three cover styles, 32 full-screen effects and a complete queue — your living room music stage",
+      summary: "Equalizer, three cover styles, 34 full-screen effects and a complete queue — your living room music stage",
       items: [
         "Playback modes: sequential, repeat one, repeat all and shuffle",
         "Play queue: add, download, move up / down, remove and clear from the queue page; the current track stands out in primary-colored text with a left indicator, and the queue returns after restart",
@@ -133,7 +133,7 @@ export const enFeatures = {
         "Three cover styles: plain cover, cover + vinyl and artist portrait, switched with the remote's up / down keys or a vertical swipe; vinyl spins while playing, stops on pause and resets on track change; portrait pairs the artist photo with a color-matched lyric backdrop, rotating multiple photos and interleaving collaborators",
         "Equalizer: built-in presets plus per-band fine-tuning for your speakers and taste",
         "In-app volume: 0–100% independent of system volume, adjustable in Settings and on the playback page",
-        "Visualizer stage: 32 selectable effects in the public build — classic spectrum effects plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, instant left / right switching and the chosen effect stays fixed",
+        "Visualizer stage: 34 full-screen effects — classic spectrum effects plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; low / medium / high quality tiers, instant left / right switching and the chosen effect stays fixed",
         "Cassette interaction: use up / down to move among rewind, play, pause, stop and fast-forward, then press OK to operate the transport",
         "Scene effects: Midnight Rain paints rain on fogged glass with out-of-focus city / forest lights whose rain, flashes, bokeh and wiping respond to the music; Forest Cabin is a streamside miniature where the creek, waterwheel and foliage pulse along; Qingcheng Mountain is a first-person trail cruise with music-driven rain, ripples and swaying foliage and weather cycling from rain to clear, mist and drizzle; Lighthouse waves, whitecaps, clouds and rain follow the music",
         "K-song backing tracks: real-time vocal separation keeps the accompaniment full, with instant original / backing switching",

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CloseOutlined, LeftOutlined, RightOutlined } from "@ant-design/icons";
 import { Link } from "react-router-dom";
-import { effects, effectSrc, publicEffectCount } from "../data/effects";
+import { effects, effectSrc } from "../data/effects";
 import { useI18n } from "../i18n";
 
 /**
@@ -169,7 +169,7 @@ export default function EffectsPage() {
           </div>
 
           <p className="card-summary" style={{ marginTop: 24 }}>
-            {t("effectsPage.note", { count: effects.length, publicCount: publicEffectCount })}
+            {t("effectsPage.note", { count: effects.length })}
           </p>
 
           <div style={{ marginTop: 28, display: "flex", gap: 14, flexWrap: "wrap" }}>

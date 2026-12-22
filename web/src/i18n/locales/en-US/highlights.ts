@@ -21,7 +21,7 @@ export const enHighlights = {
     },
     visualizer: {
       title: "Visualizer Library",
-      desc: "32 selectable full-screen effects: classic spectrum plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth — with low / medium / high quality tiers, instant remote switching and cassette transport keys you can drive with up / down.",
+      desc: "34 selectable full-screen effects: classic spectrum plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities (57 cities), Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth — with low / medium / high quality tiers, instant remote switching and cassette transport keys you can drive with up / down.",
     },
     "photo-wall": {
       title: "Photo Wall Visualizer",

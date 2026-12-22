@@ -34,8 +34,8 @@ export const enScreens = {
     visualizer: {
       name: "Visualizer Stage",
       tag: "TV / Phone",
-      desc: "32 selectable full-screen effects in the public build — classic spectrum plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities, Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; Lighthouse and Qingcheng Mountain are high-quality-tier only. One-tap exit sits top-left, the current lyric line appears in a top pill, the song title and artist stay bottom-left, and progress dots line the bottom. The effect you pick stays fixed, cassette transport keys respond to up / down, and rain, forest and lighthouse scenes move with the music.",
-      hint: "Left / right keys instantly switch between the 32 effects",
+      desc: "34 full-screen effects — classic spectrum plus Arcade Collection, Cassette Tape, Lighthouse, Midnight Rain, Forest Cabin and Qingcheng Mountain, alongside Pixel Cities, Open Road, A Thousand Li of Rivers and Mountains, Lyric Stage and Eco Earth; Lighthouse and Qingcheng Mountain are high-quality-tier only. One-tap exit sits top-left, the current lyric line appears in a top pill, the song title and artist stay bottom-left, and progress dots line the bottom. The effect you pick stays fixed, cassette transport keys respond to up / down, and rain, forest and lighthouse scenes move with the music.",
+      hint: "Left / right keys instantly switch between the 34 effects",
     },
     "photo-wall": {
       name: "Photo Wall",
