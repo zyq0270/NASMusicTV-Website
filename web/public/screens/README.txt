@@ -1,12 +1,14 @@
 NAS Music TV 官网截图目录
 ========================
 
-【当前状态】16 张界面截图已全部就位，并已**自托管**于本目录（不再依赖外部图床 / GitHub 外链）：
+【当前状态】20 张界面截图已全部就位，并已**自托管**于本目录（不再依赖外部图床 / GitHub 外链）：
 
     01-dashboard.jpg   02-player.jpg      03-karaoke.jpg    04-mtv.jpg
-    05-visualizer.jpg  06-library.jpg     07-discover.jpg   08-search.jpg
-    09-weather-radio.jpg 10-detail.jpg    11-queue.jpg      12-mine.jpg
-    13-settings.jpg    14-connection.jpg  15-about.jpg      16-remote.jpg
+    05-visualizer.jpg  05-photo-wall.jpg  06-library.jpg    07-discover.jpg
+    08-search.jpg      09-weather-radio.jpg 10-detail.jpg   11-queue.jpg
+    12-mine.jpg        13-settings.jpg    13-settings-effects.jpg
+    13-settings-cache.jpg  13-settings-network.jpg
+    14-connection.jpg  15-about.jpg       16-remote.jpg
 
 前端读取顺序（`web/src/data/screenshots.ts` + `useScreenshots`）：
     1) 本目录 index.json（当前用的就是这个：指向下面的本地文件名）

@@ -1,9 +1,9 @@
 {
   "_comment": [
-    "官网界面截图清单（19 张，全部自托管于本目录 web/public/screens/；含 3 张设置页分区补图）。",
+    "官网界面截图清单（20 张，全部自托管于本目录 web/public/screens/；含 4 张设置页分区补图与 1 张照片墙实拍）。",
     "值写的是本地文件名（相对于 public/screens/ 目录），构建后由前端拼上 /screens/ 前缀直接引用。",
     "换图只需替换对应槽位的本地文件，无需改这里；文件名缺失时该位置显示空帧，不会破图。",
-    "槽位名与文件对应：01-dashboard … 16-remote，另含 13-settings-effects / 13-settings-cache / 13-settings-network（均为 .jpg）。",
+    "槽位名与文件对应：01-dashboard … 16-remote，另含 05-photo-wall 与 13-settings-effects / 13-settings-cache / 13-settings-network（均为 .jpg）。",
     "也可改用图床 / CDN：把值写成完整 https:// 地址即可，前端会原样使用。"
   ],
   "urls": {
@@ -12,6 +12,7 @@
     "03-karaoke": "03-karaoke.jpg",
     "04-mtv": "04-mtv.jpg",
     "05-visualizer": "05-visualizer.jpg",
+    "05-photo-wall": "05-photo-wall.jpg",
     "06-library": "06-library.jpg",
     "07-discover": "07-discover.jpg",
     "08-search": "08-search.jpg",

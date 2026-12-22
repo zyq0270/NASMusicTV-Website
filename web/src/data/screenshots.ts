@@ -3,16 +3,17 @@
  *
  * 图片来源有三种，前端按优先级取：
  *   1) `web/public/screens/index.json` 清单（可写本地文件名，也可写图床 / CDN / GitHub 外链）
- *      —— 当前用的就是这种：19 张图已自托管于 web/public/screens/（本地文件名，含 3 张设置页分区补图），不再使用 GitHub 外链。
+ *      —— 当前用的就是这种：20 张图已自托管于 web/public/screens/（本地文件名，含 3 张设置页分区补图与 1 张照片墙实拍），不再使用 GitHub 外链。
  *   2) `web/public/screens/` 下的本地图片（自动识别 .png / .jpg / .jpeg / .webp）；
  *   3) 省事别名（见 nameAliases）：首页.png / 01.png / 01-首页.jpg 等同样能识别。
  * 也可以把一堆任意命名的截图丢进某个目录，跑 `bash web/scripts/place-screenshots.sh <目录>`
  * 自动改名归档并生成清单。
  * 未提供（或文件名写错）的图片不会破图，对应位置渲染空帧并只显示界面名。
  *
- * 现状：19 张界面截图已收齐 —— 01-dashboard … 16-remote，另含 13-settings-effects /
- * 13-settings-cache / 13-settings-network 三张设置页分区补图。其中 16 张已于 2026-12-22
- * 换为 v2.40.x 扁平化实拍，04-mtv / 05-visualizer / 16-remote 仍沿用旧图，待补拍。
+ * 现状：20 张界面截图已收齐 —— 01-dashboard … 16-remote（含 05-photo-wall），另含
+ * 13-settings-effects / 13-settings-cache / 13-settings-network 三张设置页分区补图。
+ * 其中 16 张已于 2026-12-22 换为 v2.40.x 扁平化实拍，05-photo-wall 于同日补入照片墙实拍；
+ * 04-mtv / 05-visualizer / 16-remote 仍沿用旧图，待补拍。
  *   - 首页主视觉：不再单独提供 00-hero.png，自动复用 01-dashboard。
  *   - 社交分享图：不再单独提供 00-share-cover.png，index.html 的 og:image 复用本地 01-dashboard.jpg。
  *   - 手机版 5 张为可选项（本轮不提供），后续补图会自动出现 TV / 手机 切换按钮。
@@ -63,6 +64,7 @@ export const nameAliases: Record<string, string[]> = {
   "03-karaoke": ["03", "3", "03-K歌", "K歌", "卡拉OK"],
   "04-mtv": ["04", "4", "04-MTV", "MTV"],
   "05-visualizer": ["05", "5", "05-可视化", "可视化", "可视化舞台"],
+  "05-photo-wall": ["05-photo", "05-照片墙", "照片墙", "照片墙可视化"],
   "06-library": ["06", "6", "06-曲库", "曲库"],
   "07-discover": ["07", "7", "07-发现", "发现"],
   "08-search": ["08", "8", "08-搜索", "搜索"],
@@ -164,6 +166,12 @@ export const screenShots: Record<string, ShotSpec> = {
     spec: "已收齐（1568×883）",
     note:
       "可视化舞台：左上角圆形关闭（×）按钮、顶部居中半透明胶囊标题（当前句歌词）、占满屏幕的可视化效果（数学函数散点曲线：坐标轴 / 网格 / 刻度 + 右侧「y sin(x/2) sin(x/3)」图例）、左下角歌名 + 歌手、最底部一排进度圆点指示器（当前点青蓝高亮）。",
+  },
+  "photo-wall": {
+    file: "05-photo-wall.png",
+    spec: "已收齐（2712×1220，TV 横屏）",
+    note:
+      "照片墙页（v2.40.x 实拍）：全屏轮播照片（逆光树影与夕阳），切换过程中叠加绿色竖条转场；顶部胶囊显示当前歌词行（制作人信息），左下角显示当前歌名《祝福》，右下角为红色拍摄日期水印（2023/10/03 11:26:17）。画面左上角一键关闭，背景保持深色以衬托照片。",
   },
   library: {
     file: "06-library.png",

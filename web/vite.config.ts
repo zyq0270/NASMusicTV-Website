@@ -27,9 +27,9 @@ const apkSourceDir = fileURLToPath(new URL("../download", import.meta.url));
 /* --------------------------------------------------------------------------
  * 应用最新版 CHANGELOG 注入
  * 来源优先级：
- *   1. 应用仓库 ../NASMusicTV/CHANGELOG.md（本地构建，随应用发版自动同步）
- *   2. 本仓库 web/src/data/appChangelog.md 快照（Docker / CI 构建上下文里没有应用仓库）
- * 解析出最新一节（版本、日期、一句话摘要、Added/Fixed 分区条目），
+ *   1. 本仓库 web/src/data/appChangelog.md（网站面向用户的功能视角文案，本地与 Docker / CI 一致）
+ *   2. 应用仓库 ../NASMusicTV/CHANGELOG.md（快照缺失时的回落）
+ * 解析出最新一节（版本、日期、一句话摘要、Added/Changed 分区条目），
  * 以 __APP_CHANGELOG_LATEST__ 注入下载页；解析不到时注入空结构，页面自动隐藏。
  * -------------------------------------------------------------------------- */
 interface AppChangelogSection {
@@ -101,8 +101,8 @@ function parseAppChangelog(text: string): AppChangelogLatest | null {
 
 function readAppChangelog(): AppChangelogLatest | null {
   const sources = [
-    fileURLToPath(new URL("../NASMusicTV/CHANGELOG.md", import.meta.url)),
     fileURLToPath(new URL("./src/data/appChangelog.md", import.meta.url)),
+    fileURLToPath(new URL("../NASMusicTV/CHANGELOG.md", import.meta.url)),
   ];
   for (const file of sources) {
     if (!existsSync(file)) continue;

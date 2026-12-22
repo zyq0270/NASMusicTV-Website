@@ -156,7 +156,7 @@ export interface StatItem {
 
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
-  { key: "parallelSources", value: "4" },
+  { key: "parallelSources", value: "5" },
   { key: "visualEffects", value: "32" },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
