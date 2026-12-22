@@ -33,7 +33,7 @@ NAS Music TV 的**官方网站**（落地页）。纯前端单页站点，介绍
 
 整个网站**不依赖任何后端**：界面截图通过 `index.json` 清单加载，缺失时自动渲染 CSS 空帧占位。
 
-当前 16 张界面截图中，12 张已于 2026-12-22 替换为 v2.40.x 扁平化实拍（01 / 02 / 03 / 06 / 07 / 08 / 09 / 10 / 11 / 12 / 14 / 15）；04-mtv、05-visualizer、13-settings、16-remote 仍沿用改版前画面，待补拍。换图只需同名覆盖 `web/public/screens/` 下的 `.jpg`，`index.json` 无需改动。
+当前 19 张界面截图（含 3 张设置页分区补图）中，16 张已于 2026-12-22 替换为 v2.40.x 扁平化实拍（01 / 02 / 03 / 06 / 07 / 08 / 09 / 10 / 11 / 12 / 13-settings / 13-settings-effects / 13-settings-cache / 13-settings-network / 14 / 15）；04-mtv、05-visualizer、16-remote 仍沿用改版前画面，待补拍。换图只需同名覆盖 `web/public/screens/` 下的 `.jpg`，`index.json` 无需改动。
 
 ---
 

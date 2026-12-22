@@ -1,7 +1,7 @@
 /**
  * 多语言体系 · English dictionary (en-US) · Screens
  *
- * 收录：界面预览页 / 首页 Screens 区的 17 个界面。
+ * 收录：界面预览页 / 首页 Screens 区的 20 个界面（含 3 张设置页分区补图）。
  * 文案按 v2.40.0 扁平化改版及 v2.40.1~v2.40.4 后续调整同步（2026-12-22）。
  */
 
@@ -81,7 +81,25 @@ desc: "32 selectable full-screen visualizer effects in the public build (the cla
     settings: {
       name: "Settings",
       tag: "TV / Phone",
-      desc: "Split left / right: the settings sidebar is now three groups with twelve sections (no longer just General / Playback / Download / Server), with primary-colored text and a 2dp underline for the selection. One page manages language, theme (follow system / dark / light), playback mode, in-app volume, the auto-find-full-song and extended-resolve-scope switches, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song default mode, lyric font size, log level, weather API key and endpoint configuration; a playlist card (server playlists / push to NAS) and a Baidu Netdisk “Browse netdisk” entry were added, and cache management groups NAS library cache with netdisk index overview / rebuild / clear and extraction progress. The old “Focus highlight” and “Interface animation” switches are gone; LX script entries are indented one level and disabled when the master switch is off.",
+      desc: "Split left / right: the settings sidebar is now three groups with twelve sections (Playback experience / Content & sources / System & maintenance, no longer just General / Playback / Download / Server), with a teal primary-colored label and a 3dp left indicator bar (plus a 2dp underline on the top bar) for the selection. One page manages language, theme (follow system / dark / light), playback mode, in-app volume, the auto-find-full-song and extended-resolve-scope switches, visualizer quality (low / medium / high), the local music master switch, lyric scaling, cover filters, the K-song default mode, lyric font size, log level, weather API key and endpoint configuration; a playlist card (server playlists / push to NAS) and a Baidu Netdisk “Browse netdisk” entry were added, and cache management groups NAS library cache with netdisk index overview / rebuild / clear and extraction progress. The old “Focus highlight” and “Interface animation” switches are gone; LX script entries are indented one level and disabled when the master switch is off.",
+    },
+    "settings-effects": {
+      name: "Settings · Visual Effects",
+      tag: "TV / Phone",
+      desc: "The “Visual effects” settings section: “Visualizer” offers high / medium / low quality tiers to match device performance — High is maximum quality (350 particles / 3 glow layers / frame buffering allowed, may drop frames on low-end devices), Medium is the balanced default (64 columns / 150 particles / 2 glow layers), and Low saves power (32 columns / no particles / no trails, ULTRA effects unavailable). The selected sidebar item uses a teal primary-colored label and a 3dp indicator bar.",
+      hint: "Left / right to change quality tier; OK to confirm",
+    },
+    "settings-cache": {
+      name: "Settings · Cache",
+      tag: "TV / Phone",
+      desc: "The “Cache management” settings section: four stat cards at the top show total usage (135.1 MB in the screenshot), covers (97.5 MB), lyrics (19.3 KB) and free space (4.39 GB), grouping NAS library cache and netdisk index overview. “Cache strategy” below offers automatic lyric / cover caching toggles, plus rebuild / clear and extraction progress entries.",
+      hint: "Move focus with the D-pad; OK toggles a switch",
+    },
+    "settings-network": {
+      name: "Settings · Advanced Network",
+      tag: "TV / Phone",
+      desc: "The “Advanced network” settings section: a “Connectivity” network test entry and “Music search endpoints” configuration (a custom endpoint replaces the official address directly — a typo breaks connectivity — with preset endpoints and an “Expand all” action). The weather API key and other endpoint settings are managed here too.",
+      hint: "OK to run the network test or expand endpoints",
     },
     connection: {
       name: "Connection",

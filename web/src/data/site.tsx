@@ -211,7 +211,7 @@ export const featureModules: FeatureModule[] = [
   { key: "mobile", icon: <MobileOutlined /> },
 ];
 
-/** 界面预览的 17 个界面（有序）：文案在词典 screens.<key> 中维护 */
+/** 界面预览的 20 个界面（有序，含 3 张设置页分区补图）：文案在词典 screens.<key> 中维护 */
 export const screenKeys = [
   "dashboard",
   "player",
@@ -227,6 +227,9 @@ export const screenKeys = [
   "queue",
   "mine",
   "settings",
+  "settings-effects",
+  "settings-cache",
+  "settings-network",
   "connection",
   "about",
   "remote",
