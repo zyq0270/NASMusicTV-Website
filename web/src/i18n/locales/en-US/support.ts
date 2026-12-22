@@ -25,15 +25,19 @@ export const enSupport = {
     },
     {
       q: "Why is the main download link on Gitee?",
-      a: "The current v2.39.51 package is about 56 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds. The newest Gitee Release is currently v2.39.48 and will catch up automatically once v2.39.51 is published.",
+      a: "The current v2.40.4 package is about 58 MB (R8 disabled since v2.39.32), above the 25 MiB per-file limit of the Tencent Cloud EdgeOne Makers plan hosting this site, so it is not published alongside the site. The main link opens the newest Gitee Release page (/releases/latest) — no login, no access code, fast in China, and it follows the newest release automatically; pick the APK attachment there. GitHub / Gitee Releases keep historical builds. The newest Gitee Release is currently v2.39.51 and will catch up automatically once v2.40.4 is published.",
+    },
+    {
+      q: "Which quality tiers offer Forest Cabin and Qingcheng Mountain?",
+      a: "Forest Cabin is a BASIC-tier effect and works in all three quality tiers. Qingcheng Mountain is ULTRA tier, so like Lighthouse, Eco Earth and World it appears only at the highest tier. On phones it starts at the smooth tier and auto-adjusts by measured frame rate. Both are built-in WebView scenes; the gallery shows renders of those scenes.",
     },
     {
       q: "Why does the NAS library open almost instantly?",
       a: "Since v2.39.45, songs, albums and metadata are cached locally: reconnecting to the same NAS shows cached data first and skips a full network pull, while switching servers invalidates the cache automatically. Reads obey the NAS source switch — turning it off stops cache use without clearing it. Rebuild / clear controls live in Settings → Cache management; Music sources only keeps “Re-cache” and a progress bar.",
     },
     {
-      q: "How do LX HTTP API, Meting and LX script sources work together?",
-      a: "LX HTTP API can run alongside Meting: with both on, LX HTTP API is tried first and falls back to Meting on a miss; either one also works alone for search and playback. Meting now has five preset endpoints, with a collapsible list and health status in Settings. LX script sources fetch higher-quality direct links; the built-in list refreshes automatically on upgrade while sources you added or imported stay untouched.",
+      q: "How do HTTP API, Meting and LX script sources work together?",
+      a: "The former “LX HTTP API” is now “HTTP API”, expanded into a multi-backend pool (GD / Jianbing Search / Xiaobai Music / TuneHub). It can run alongside Meting: HTTP API is tried first with automatic fallback to Meting on a miss, and either works alone for search and playback. Backends fall back in health order with independent throttling and 429 breakers, and Settings lets you pick the default. Meting has five preset endpoints, while LX script sources fetch higher-quality direct links; the built-in list refreshes on upgrade and sources you added or imported stay untouched.",
     },
     {
       q: "Can I listen without connecting a NAS backend?",
@@ -65,6 +69,14 @@ export const enSupport = {
     },
   ],
   changelog: {
+    v2_40_4: "Added E60 “Qingcheng Mountain after Rain”: a first-person mountain trail auto-cruises while music drives rain, ripples and swaying foliage. Track changes cycle rain → clear → mist → drizzle, with remote up / down or a phone swipe to step manually and a weather label bottom-right. High-quality tier only; phones start on the smooth tier and auto-adjust by measured frame rate. Fixed the phone tier being pinned to high, jittery drizzle, a stuck quality downgrade after switching back to auto, WebGL reload state mismatch and the photo stage not returning to cover / vinyl with up / down.",
+    v2_40_3: "A broad stability pass: the quality badge no longer reverts, cancelled searches stop requesting and no longer fail endpoints, LX script redirects are checked hop by hop, server switches no longer mix old pages, QR pages send a one-time token per request, clearing downloads cancels in-flight tasks and deletions no longer resurrect tracks. Cover search falls back to iTunes on Meting timeouts and is decoupled from lyric search; sung karaoke characters in the photo style are lightened, the immersive stage retries focus, E59 / WebView and Lighthouse rendering are fixed. Also fixed exit confirmation, two-space “title  artist” txt playlists, playlist-completion feedback, QR port conflicts and an empty “Recommended for you” heading.",
+    v2_40_2: "The landscape player was re-laid out against the prototype (380dp left column with a 300dp cover, icon buttons and hairline progress track), and the “re-search lyrics & cover” entry remains in the lyric-source dropdown in both landscape and portrait.",
+    v2_40_1: "Dark mode uses bright foregrounds for primary / secondary buttons and selected items, fixing dim confirm buttons in connection dialogs. Selected states across top navigation, My Page, artist details, settings chips, discover filters, radio tags, global search sources, weather moods, metadata cleanup and lyric sizing now use primary-colored text plus a 2dp underline; equalizer presets use an indicator bar.",
+    v2_40_0: "Added a global search sheet in the top bar with source filters, recent searches and clearing, submitting into a filtered library; artist details gain album / song pagination, Settings gains playlist cards (server playlists / push to NAS), a netdisk browse entry and four cache stats, and My Page gains playlist management. The UI is now flat: controls have no fill or border by default, focus is a 3dp primary outline plus a left indicator, radius / spacing / motion / icon tokens are unified, and every icon is vector with accessibility labels.",
+    v2_39_54: "Forest Cabin now embeds the complete original prototype page with the scene matching the prototype and the streamside cabin pulsing to music. Fixed a black flash at launch (sky-color base + fade-in) and a frozen scene (very slow camera orbit with subtle musical push-in).",
+    v2_39_53: "Added E59 “Forest Cabin”: a miniature cabin by the stream whose creek, cabin and foliage pulse with the music.",
+    v2_39_52: "Photo-style stability: fixed permanent black screens when a track has no photo and no fallback to cover art, and the previous track's photo lingering after a track change; the current lyric line is warm orange again. Background compositing now recycles source bitmaps and clears the cache under memory pressure.",
     v2_39_51: "The immersive player gains a “Portrait” style: the artist photo sits on the left while the lyric background is tinted from that photo and joins it seamlessly; multiple photos rotate per artist and collaborations interleave each artist's photos; when no photo is available, lyrics start on black and switch automatically once it loads. Fixed the seam between photo and lyric backdrop, an over-blurred photo outline and lyrics disappearing when no photo could be fetched.",
     v2_39_50: "The immersive player gains a vinyl cover style: half a record peeks out on the right, spinning one turn every 20 seconds while playing, stopping on pause and resetting on track change; cover / vinyl / portrait switch with the remote's up / down keys or a vertical swipe. Covers are square with natural top-right lighting, the whole page uses a full-screen blurred artwork-tinted backdrop, the gradient before the lyrics is gone, and vinyl grooves are finer with fixed disc lighting.",
     v2_39_49: "Hardened online-source and NAS-library failure paths: fixed propagation and recovery for backend paging / batch queries / cache writes, queue state after quality switching / retries / crossfade track changes, corrupted lyric cache recovery, interrupted background writes and short-track replacement recovery; fixed wrong-song URL resolution, distorted endpoint health, oversized responses, uncontrolled search timeouts, lost multi-backend fallback state and direct-link guard bypasses; plus lost volume steps, cover resolution blocking the UI, stale lists, slow file deletion, back-key cleanup, nested list scrolling, focus stealing and annual-report card layout.",
@@ -119,6 +131,7 @@ export const enSupport = {
       DESERT_SMOKE: "Desert Smoke",
       DNA: "DNA Helix",
       ECO_GLOBE: "Eco Earth",
+      FOREST_CABIN: "Forest Cabin",
       HIGHWAY: "Open Road",
       HYPNOTIC_FUNCTION: "Hypnotic",
       LIGHT_BEAMS: "Light Beams",
@@ -133,6 +146,7 @@ export const enSupport = {
       ORBITAL_RINGS: "Solar System",
       PHOTO_WALL: "Photo Wall",
       QIANLI_SCROLL: "A Thousand Li of Rivers and Mountains",
+      QINGCHENG_TRAIL: "Qingcheng Mountain after Rain",
       RADAR_GRID: "Radar",
       RAIN_ON_GLASS: "Midnight Rain",
       SEASIDE: "Seaside",

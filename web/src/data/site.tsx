@@ -41,20 +41,20 @@ export const site = {
 
 /**
  * 应用最新版本（下载页 / 首页 / 关于页共用，唯一来源）。
- * 当前对应应用仓库 v2.39.51 / versionCode 236（2026-12-13）。
- * 注：Gitee 最新 Release 当前为 v2.39.48，主下载入口 /releases/latest 会自动跟随发版。
+ * 当前对应应用仓库 v2.40.4 / versionCode 244（2026-12-21）。
+ * 注：Gitee 最新 Release 当前为 v2.39.51，主下载入口 /releases/latest 会自动跟随发版。
  */
-export const APK_VERSION = "v2.39.51";
+export const APK_VERSION = "v2.40.4";
 
 /**
  * APK 分发方式（网站 1.3.3 起）：
- * 当前安装包约 56 MB（v2.39.32 起关闭 R8 后体积增长），超过腾讯云 EdgeOne Makers 单文件 25 MiB 上限，
+ * 当前安装包约 58 MB（v2.39.32 起关闭 R8 后体积增长），超过腾讯云 EdgeOne Makers 单文件 25 MiB 上限，
  * 因此不随站点产物发布。主入口为「Gitee 最新 Release 页面」（/releases/latest），
  * 浏览器访问会 302 到最新版本的 Release 页，用户在该页点 APK 附件下载；
  * 好处是发版后无需改官网链接即可指向最新版。
  * GitHub / Gitee Releases 收录历史版本。发新版只需改 APK_VERSION（版本号 / 文件名 / 文案随动）。
  */
-export const APK_SIZE = "56 MB";
+export const APK_SIZE = "58 MB";
 
 /** 文件名仅用于版本卡展示；由版本号自动推导 */
 export const APK_FILE_NAME = `NASMusicTV-release-${APK_VERSION.replace(/\./g, "-")}.apk`;
@@ -94,6 +94,14 @@ export interface RecentChangelogEntry {
 }
 
 export const recentChangelog: RecentChangelogEntry[] = [
+  { version: "v2.40.4", date: "12-21", highlight: true },
+  { version: "v2.40.3", date: "12-19", highlight: true },
+  { version: "v2.40.2", date: "12-19" },
+  { version: "v2.40.1", date: "12-19" },
+  { version: "v2.40.0", date: "12-19", highlight: true },
+  { version: "v2.39.54", date: "12-18" },
+  { version: "v2.39.53", date: "12-18", highlight: true },
+  { version: "v2.39.52", date: "12-14" },
   { version: "v2.39.51", date: "12-13", highlight: true },
   { version: "v2.39.50", date: "12-12", highlight: true },
   { version: "v2.39.49", date: "12-12" },
@@ -138,7 +146,7 @@ export const recentChangelog: RecentChangelogEntry[] = [
 ];
 
 /** 下载页「版本说明」标题范围 */
-export const CHANGELOG_RANGE = "v2.38.15 → v2.39.51";
+export const CHANGELOG_RANGE = "v2.38.15 → v2.40.4";
 
 /** 首页统计项：value 为数字本体，label 文案在词典 stats.<key> 中维护 */
 export interface StatItem {
@@ -149,7 +157,7 @@ export interface StatItem {
 export const stats: StatItem[] = [
   { key: "nasBackends", value: "5" },
   { key: "parallelSources", value: "4" },
-  { key: "visualEffects", value: "30" },
+  { key: "visualEffects", value: "32" },
   { key: "photoTransitions", value: "70" },
   { key: "oneApk", value: "1" },
 ];

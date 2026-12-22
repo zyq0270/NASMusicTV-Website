@@ -33,6 +33,7 @@ export const effects: EffectShot[] = [
   { enum: "DESERT_SMOKE" },
   { enum: "DNA" },
   { enum: "ECO_GLOBE" },
+  { enum: "FOREST_CABIN", prototype: true },
   { enum: "HIGHWAY", restricted: true },
   { enum: "HYPNOTIC_FUNCTION" },
   { enum: "LIGHTHOUSE" },
@@ -47,6 +48,7 @@ export const effects: EffectShot[] = [
   { enum: "ORBITAL_RINGS" },
   { enum: "PHOTO_WALL" },
   { enum: "QIANLI_SCROLL" },
+  { enum: "QINGCHENG_TRAIL", prototype: true },
   { enum: "RADAR_GRID" },
   { enum: "RAIN_ON_GLASS" },
   { enum: "SEASIDE" },
@@ -63,5 +65,5 @@ export const effectSrc = (shot: EffectShot): string => `${EFFECTS_DIR}${shot.enu
 /** 图集中因版权原因未公开的效果（仅展示快照） */
 export const restrictedEffects = effects.filter((s) => s.restricted);
 
-/** 公开版可选特效数 = 图集总数 − 未公开数（当前 32 − 2 = 30，与应用公开版一致） */
+/** 公开版可选特效数 = 图集总数 − 未公开数（当前 34 − 2 = 32，与应用公开版一致） */
 export const publicEffectCount = effects.length - restrictedEffects.length;
